@@ -1,0 +1,2699 @@
+,cell_type,scim_raw,scim_common
+AAACATACAACCAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAACATTGAGCTAC-1,B,B cell,B
+AAACATTGATCAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAACCGTGCTTCCG-1,CD16 Mono,classical monocyte,CD14 Mono
+AAACCGTGTATGCG-1,NK,innate lymphoid cell,NK
+AAACGCACTGGTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAACGCTGACCAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAACGCTGGTTCTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAACGCTGTAGCCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAACGCTGTTTCTG-1,CD14 Mono,macrophage,CD14 Mono
+AAACTTGAAAAACG-1,B,B cell,B
+AAACTTGATCCAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAAGAGACGAGATA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAAGAGACGCGAGA-1,CD14 Mono,monocyte,CD14 Mono
+AAAGAGACGGACTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAAGAGACGGCATT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AAAGATCTGGGCAA-1,CD14 Mono,macrophage,CD14 Mono
+AAAGCAGAAGCCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAAGCAGATATCGG-1,CD14 Mono,macrophage,CD14 Mono
+AAAGCCTGTATGCG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+AAAGGCCTGTCTAG-1,B,B cell,B
+AAAGTTTGATCACG-1,B,B cell,B
+AAAGTTTGGGGTGA-1,B,B cell,B
+AAAGTTTGTAGAGA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AAAGTTTGTAGCGT-1,CD14 Mono,macrophage,CD14 Mono
+AAATCAACAATGCC-1,B,B cell,B
+AAATCAACACCAGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAATCAACCAGGAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAATCAACCCTATT-1,CD16 Mono,macrophage,CD14 Mono
+AAATCAACGGAAGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AAATCAACTCGCAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AAATCATGACCACA-1,CD16 Mono,macrophage,CD14 Mono
+AAATCCCTCCACAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAATCCCTGCTATG-1,B,B cell,B
+AAATGTTGAACGAA-1,CD14 Mono,monocyte,CD14 Mono
+AAATGTTGCCACAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAATGTTGTGGCAT-1,CD14 Mono,monocyte,CD14 Mono
+AAATTCGAAGGTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAATTCGAATCACG-1,CD14 Mono,monocyte,CD14 Mono
+AAATTCGAGCTGAT-1,CD16 Mono,macrophage,CD14 Mono
+AAATTCGAGGAGTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAATTCGATTCTCA-1,NK,innate lymphoid cell,NK
+AAATTGACACGACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAATTGACTCGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACAAACTCATTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACAAACTTTCGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACAATACGACGAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACACGTGCAGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACACGTGGAAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACACGTGGAACCT-1,CD14 Mono,classical monocyte,CD14 Mono
+AACACGTGGCTACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACACGTGTACGAC-1,CD16 Mono,macrophage,CD14 Mono
+AACAGCACAAGAGT-1,CD14 Mono,macrophage,CD14 Mono
+AACATTGATGGGAG-1,CD16 Mono,macrophage,CD14 Mono
+AACCAGTGATACCG-1,CD16 Mono,macrophage,CD14 Mono
+AACCCAGATCGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACCGATGCTCCCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AACCGATGGTCATG-1,B,B cell,B
+AACCGATGTTCTAC-1,CD14 Mono,monocyte,CD14 Mono
+AACCGCCTAGCGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACCGCCTCTACGA-1,CD14 Mono,monocyte,CD14 Mono
+AACCTACTGTGAGG-1,CD14 Mono,monocyte,CD14 Mono
+AACCTACTGTGTTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACCTTACGAGACG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACCTTACGCGAGA-1,NK,innate lymphoid cell,NK
+AACCTTACTAACGC-1,CD16 Mono,macrophage,CD14 Mono
+AACCTTTGGACGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACCTTTGTACGCA-1,CD16 Mono,macrophage,CD14 Mono
+AACGCAACAAGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGCATGACCCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGCATGCCTTCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACGCATGTACTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGCCCTCGGGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGCCCTCGTACA-1,NK,innate lymphoid cell,NK
+AACGCCCTGCTTAG-1,B,B cell,B
+AACGCCCTGGCATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGTCGAGTATCG-1,NK,innate lymphoid cell,NK
+AACGTGTGAAAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACGTGTGGCGGAA-1,B,B cell,B
+AACGTGTGTCCAAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AACGTGTGTGCTTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AACTACCTTAGAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AACTCACTCAAGCT-1,CD14 Mono,monocyte,CD14 Mono
+AACTCACTTGGAGG-1,CD14 Mono,monocyte,CD14 Mono
+AACTCGGAAAGTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AACTCGGAAGGTCT-1,CD14 Mono,monocyte,CD14 Mono
+AACTCTTGCAGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AACTGTCTCCCTTG-1,CD14 Mono,monocyte,CD14 Mono
+AACTTGCTACGCTA-1,B,B cell,B
+AACTTGCTGGGACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AAGAACGAGTGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGAAGACGTAGGG-1,B,B cell,B
+AAGACAGAAGTCTG-1,B,B cell,B
+AAGACAGAGGATCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGACAGATTACCT-1,CD14 Mono,monocyte,CD14 Mono
+AAGAGATGGGTAGG-1,B,B cell,B
+AAGATGGAAAACAG-1,B,B cell,B
+AAGATGGAGAACTC-1,CD14 Mono,classical monocyte,CD14 Mono
+AAGATGGAGATAAG-1,CD14 Mono,monocyte,CD14 Mono
+AAGATTACAACCTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AAGATTACAGATCC-1,CD14 Mono,monocyte,CD14 Mono
+AAGATTACCCGTTC-1,CD14 Mono,monocyte,CD14 Mono
+AAGATTACCGCCTT-1,DC,dendritic cell,DC
+AAGATTACCTCAAG-1,NK,innate lymphoid cell,NK
+AAGATTACTCCTCG-1,CD14 Mono,macrophage,CD14 Mono
+AAGCAAGAGCGAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGCAAGAGCTTAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGCAAGAGGTGTT-1,NK,innate lymphoid cell,NK
+AAGCACTGAGCAAA-1,B,B cell,B
+AAGCACTGCATACG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGCACTGGTTCTT-1,B,B cell,B
+AAGCCAACGTGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGCCATGAACTGC-1,DC,dendritic cell,DC
+AAGCCATGACACGT-1,CD14 Mono,monocyte,CD14 Mono
+AAGCCATGCGTGAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGCCATGTCTCGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGCCTGACATGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGCCTGACCGAAT-1,CD14 Mono,macrophage,CD14 Mono
+AAGCGACTCCTCAC-1,CD16 Mono,macrophage,CD14 Mono
+AAGCGACTGTGTCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGCGACTTACAGC-1,B,B cell,B
+AAGCGACTTTGACG-1,CD16 Mono,macrophage,CD14 Mono
+AAGCGTACGTCTTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGGCTTGCGAACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGGTCACGGTTAC-1,CD14 Mono,monocyte,CD14 Mono
+AAGGTCACTGTTTC-1,B,B cell,B
+AAGGTCACTTCCCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGGTCTGACAGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGGTCTGCAGATC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AAGGTCTGGTATGC-1,CD14 Mono,macrophage,CD14 Mono
+AAGTAACTCTGAAC-1,CD14 Mono,monocyte,CD14 Mono
+AAGTAACTGAGATA-1,B,B cell,B
+AAGTAGGATACAGC-1,NK,innate lymphoid cell,NK
+AAGTATACCGAACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGTCCGACTTGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AAGTCCGATAGAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGTCTCTAGTCGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AAGTCTCTCGGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AAGTGGCTTGGAGG-1,B,B cell,B
+AAGTTCCTCATTCT-1,CD16 Mono,macrophage,CD14 Mono
+AAGTTCCTTCTTAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATAAGCTCGAATC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATAAGCTCGTTGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATACCCTGGACGA-1,B,B cell,B
+AATACCCTGGCATT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATACTGAAAGGGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATACTGAATTGGC-1,NK,innate lymphoid cell,NK
+AATAGGGAACCCTC-1,B,B cell,B
+AATAGGGAGAATGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATCAAACTATCGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATCCGGAATGCTG-1,B,B cell,B
+AATCCTACCGGTAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATCCTTGACGGGA-1,CD14 Mono,monocyte,CD14 Mono
+AATCCTTGGTGAGG-1,NK,innate lymphoid cell,NK
+AATCGGTGGAACTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATCGGTGTGCTTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATCTAGAAAAGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATCTAGAATCGGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATCTCACAGCCTA-1,CD14 Mono,classical monocyte,CD14 Mono
+AATCTCACTCTAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATCTCTGAACAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATCTCTGCTTTAC-1,NK,innate lymphoid cell,NK
+AATGATACACCAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATGATACGGTCAT-1,CD14 Mono,macrophage,CD14 Mono
+AATGCGTGACACCA-1,B,B cell,B
+AATGCGTGGACGGA-1,DC,dendritic cell,DC
+AATGCGTGGCTATG-1,B,follicular B cell,B
+AATGGAGAATCGTG-1,CD14 Mono,monocyte,CD14 Mono
+AATGGAGATCCTTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATGGCTGACACCA-1,B,B cell,B
+AATGGCTGCGTGAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATGGCTGTAAAGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATGGCTGTACTCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATGGCTGTGAAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AATGTAACGGTGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATGTAACGTTTGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATGTCCTCTTCTA-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATGTTGACAGTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATGTTGAGTTGAC-1,CD14 Mono,macrophage,CD14 Mono
+AATGTTGATCTACT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+AATTACGAATTCCT-1,DC,dendritic cell,DC
+AATTACGACTTCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATTACGAGTAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AATTACGAGTGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AATTACGATTGGCA-1,B,B cell,B
+AATTCCTGCTCAGA-1,B,B cell,B
+AATTGATGTCGCAA-1,CD16 Mono,macrophage,CD14 Mono
+AATTGTGACTTGGA-1,B,B cell,B
+ACAAAGGAGGGTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAAATTGATTCTC-1,CD16 Mono,macrophage,CD14 Mono
+ACAAATTGCTCAGA-1,CD14 Mono,macrophage,CD14 Mono
+ACAAATTGTTGCGA-1,NK,innate lymphoid cell,NK
+ACAACCGAGGGATG-1,NK,innate lymphoid cell,NK
+ACAACCGAGTTACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACAAGAGAAGTCGT-1,CD14 Mono,monocyte,CD14 Mono
+ACAAGAGACTTATC-1,CD4 T,"CD8-positive, alpha-beta T cell",CD8 T
+ACAAGAGAGTTGAC-1,B,B cell,B
+ACAATCCTAACCGT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ACAATCCTTAGCGT-1,B,B cell,B
+ACAATTGACTGACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAATTGATGACTG-1,NK,innate lymphoid cell,NK
+ACACAGACACCTGA-1,CD14 Mono,macrophage,CD14 Mono
+ACACAGACCATACG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACACCAGAGGGCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACACCCTGGTGTTG-1,NK,innate lymphoid cell,NK
+ACACGAACAGTTCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACACGATGACGCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACACGATGATGTGC-1,CD14 Mono,monocyte,CD14 Mono
+ACACGATGTCGTAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACACGATGTGGTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGACACGGCATT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGACACGTTGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACAGCAACACCTAG-1,CD14 Mono,monocyte,CD14 Mono
+ACAGCAACCTCAAG-1,CD16 Mono,macrophage,CD14 Mono
+ACAGGTACCCCACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACAGGTACGCTGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGGTACTGGTGT-1,NK,innate lymphoid cell,NK
+ACAGTCGACCCAAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGTCGACCGATA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGTGACTCACCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGTGACTCTATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACAGTGTGGTCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACAGTGTGTTGCGA-1,CD14 Mono,macrophage,CD14 Mono
+ACATCACTCTACTT-1,CD14 Mono,monocyte,CD14 Mono
+ACATGGTGAAGCCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACATGGTGCAACCA-1,B,B cell,B
+ACATGGTGCGAGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACATGGTGCGTTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACATTCTGGCATAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACATTCTGGGAACG-1,CD14 Mono,monocyte,CD14 Mono
+ACCAACGACATGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCACAGAAAGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCACAGAGTTGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACCACCTGTGTGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCACGCTACAGCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCACGCTACCCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCACGCTGCGAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCACGCTGCTGTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCAGCCTGACAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCAGTGAACGGTT-1,B,B cell,B
+ACCAGTGAATACCG-1,CD16 Mono,macrophage,CD14 Mono
+ACCAGTGAGGGATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCAGTGATGACTG-1,CD14 Mono,macrophage,CD14 Mono
+ACCATTACCTTCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCATTACGAGATA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCATTTGTCATTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCCAAGAACTGTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCCAAGAATTCCT-1,CD16 Mono,macrophage,CD14 Mono
+ACCCAAGAGGACAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCCAAGATTCACT-1,B,follicular B cell,B
+ACCCACTGCGCCTT-1,CD14 Mono,monocyte,CD14 Mono
+ACCCACTGGACAGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACCCACTGGTTCAG-1,Platelet,platelet,Platelet
+ACCCACTGTCGTAG-1,CD14 Mono,monocyte,CD14 Mono
+ACCCAGCTCAGAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCCAGCTGTTAGC-1,CD14 Mono,macrophage,CD14 Mono
+ACCCAGCTTGCTTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACCCGTTGATGACC-1,B,B cell,B
+ACCCGTTGCTGCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCCGTTGCTTCTA-1,DC,follicular B cell,B
+ACCCTCGACCTATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCCTCGACGGTAT-1,B,B cell,B
+ACCCTCGATAAGGA-1,CD14 Mono,macrophage,CD14 Mono
+ACCCTCGATCAAGC-1,CD14 Mono,macrophage,CD14 Mono
+ACCGTGCTACCAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCGTGCTGGAACG-1,B,B cell,B
+ACCTATTGCTGAGT-1,B,B cell,B
+ACCTATTGTGCCCT-1,CD16 Mono,macrophage,CD14 Mono
+ACCTCCGAGTCCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCTCCGATATGCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCTCCGATGCTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACCTCGTGAACCAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACCTGAGATATCGG-1,Platelet,classical monocyte,CD14 Mono
+ACCTGGCTAAGTAG-1,NK,innate lymphoid cell,NK
+ACCTGGCTGTCTTT-1,CD14 Mono,non-classical monocyte,CD16 Mono
+ACCTTTGACTCCCA-1,CD14 Mono,monocyte,CD14 Mono
+ACCTTTGAGGAACG-1,CD14 Mono,macrophage,CD14 Mono
+ACCTTTGAGGAAGC-1,CD16 Mono,monocyte,CD14 Mono
+ACGAACACCTTGTT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGAACTGGCTATG-1,Platelet,platelet,Platelet
+ACGAAGCTCTCCAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGAAGCTCTGAGT-1,B,B cell,B
+ACGACCCTATCTCT-1,CD16 Mono,macrophage,CD14 Mono
+ACGACCCTGATGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGACCCTTGACAC-1,B,B cell,B
+ACGACCCTTGACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGAGGGACAGGAG-1,DC,dendritic cell,DC
+ACGAGGGACGAACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACGAGGGATGTAGC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ACGAGTACCCTAAG-1,B,B cell,B
+ACGAGTACGAATCC-1,B,B cell,B
+ACGATCGAGGACTT-1,NK,innate lymphoid cell,NK
+ACGATCGAGTCACA-1,CD14 Mono,monocyte,CD14 Mono
+ACGATGACAATGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGATGACTGGTCA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ACGATTCTACGGGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGCAATGGTTCAG-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGCACCTGTTAGC-1,B,B cell,B
+ACGCCACTGAACTC-1,CD14 Mono,monocyte,CD14 Mono
+ACGCCGGAAACCAC-1,CD14 Mono,monocyte,CD14 Mono
+ACGCCGGAAAGCCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGCCGGAAATGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGCCTTGCTCCCA-1,CD16 Mono,macrophage,CD14 Mono
+ACGCGGTGGCGAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGCGGTGTGTGGT-1,B,B cell,B
+ACGCGGTGTTTGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGCTCACAGTACC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACGCTCACCCTTGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGCTGCTGTTCTT-1,NK,innate lymphoid cell,NK
+ACGGAACTCAGATC-1,NK,innate lymphoid cell,NK
+ACGGAACTGTCGTA-1,CD16 Mono,macrophage,CD14 Mono
+ACGGAGGACTCTTA-1,CD14 Mono,monocyte,CD14 Mono
+ACGGATTGGGAGGT-1,B,B cell,B
+ACGGATTGGTTAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGGCTCTGAGCAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGGCTCTTGCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGGTAACCGCTAA-1,CD8 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ACGGTAACCTTCGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGGTAACGGTGGA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ACGGTAACTCGCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGGTATGAGTCGT-1,CD14 Mono,macrophage,CD14 Mono
+ACGGTATGGGTATC-1,B,B cell,B
+ACGGTATGGTTGTG-1,B,B cell,B
+ACGGTCCTAACGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGGTCCTCGGGAA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ACGTAGACAACCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGTAGACTACAGC-1,B,B cell,B
+ACGTCAGAAACGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGTCAGAGAGCTT-1,CD14 Mono,monocyte,CD14 Mono
+ACGTCAGAGGGATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGTCCTGATAAGG-1,CD14 Mono,monocyte,CD14 Mono
+ACGTCCTGTGAACC-1,CD16 Mono,classical monocyte,CD14 Mono
+ACGTCGCTCCTGAA-1,Other,lymphocyte,Other
+ACGTCGCTCTATTC-1,CD14 Mono,dendritic cell,DC
+ACGTCGCTTCTCAT-1,B,B cell,B
+ACGTGATGCCATGA-1,DC,dendritic cell,DC
+ACGTGATGGGTCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGTGATGTAACCG-1,CD16 Mono,macrophage,CD14 Mono
+ACGTGATGTGACAC-1,NK,innate lymphoid cell,NK
+ACGTGCCTCCGTAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGTGCCTTCTATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGTTACTTTCCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACGTTGGAAAAGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGTTGGAAACCTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACGTTGGACCGTAA-1,CD14 Mono,monocyte,CD14 Mono
+ACGTTGGAGCCAAT-1,NK,innate lymphoid cell,NK
+ACGTTGGATATGGC-1,B,B cell,B
+ACGTTGGATCAGGT-1,CD14 Mono,monocyte,CD14 Mono
+ACGTTTACATCAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTAAAACCCACAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTAAAACTCGACA-1,CD14 Mono,macrophage,CD14 Mono
+ACTACGGAATTTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTACGGACCTATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTACGGATCGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTACTACTAAGGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTAGGTGGAACCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTAGGTGGAACTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTATCACCTTGGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTATCACTGCCAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACTCAGGACTGAAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACTCAGGATCTATC-1,B,B cell,B
+ACTCAGGATTCGTT-1,CD14 Mono,monocyte,CD14 Mono
+ACTCCTCTCAACTG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ACTCGCACGAAAGT-1,CD14 Mono,monocyte,CD14 Mono
+ACTCGCACTACGAC-1,CD14 Mono,monocyte,CD14 Mono
+ACTCTCCTGACACT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTCTCCTGCATAC-1,CD4 T,hematopoietic stem cell,Other
+ACTCTCCTGTTTGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACTGAGACAACCAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTGAGACCCATAG-1,CD16 Mono,macrophage,CD14 Mono
+ACTGAGACGTTGGT-1,B,B cell,B
+ACTGCCACACACGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTGCCACTCCGTC-1,NK,innate lymphoid cell,NK
+ACTGGCCTTCAGTG-1,NK,natural killer cell,NK
+ACTGTGGACGTGTA-1,CD8 T,lymphocyte,Other
+ACTGTGGATCTAGG-1,B,B cell,B
+ACTGTTACCCACAA-1,CD14 Mono,monocyte,CD14 Mono
+ACTGTTACTGCAGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTTAAGAACCACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTTAAGACCACAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTTAAGATTACTC-1,DC,dendritic cell,DC
+ACTTAGCTGCGTAT-1,CD16 Mono,macrophage,CD14 Mono
+ACTTAGCTGGGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTTCAACAAGCAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTTCAACGTAGGG-1,NK,innate lymphoid cell,NK
+ACTTCCCTTTCCGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACTTCTGACATGCA-1,B,B cell,B
+ACTTGACTCCACAA-1,B,B cell,B
+ACTTGGGAGAAAGT-1,CD14 Mono,monocyte,CD14 Mono
+ACTTGGGAGGTTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTTGGGATGTGAC-1,CD16 Mono,non-classical monocyte,CD16 Mono
+ACTTGGGATTGACG-1,CD14 Mono,classical monocyte,CD14 Mono
+ACTTGTACCCGAAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ACTTGTACCTGTCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ACTTTGTGCGATAC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ACTTTGTGGAAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ACTTTGTGGATAGA-1,CD14 Mono,monocyte,CD14 Mono
+AGAAACGAAAGTAG-1,B,B cell,B
+AGAAAGTGCGCAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAAAGTGGGGATG-1,CD14 Mono,monocyte,CD14 Mono
+AGAACAGAAATGCC-1,NK,innate lymphoid cell,NK
+AGAACAGACGACTA-1,B,B cell,B
+AGAACAGAGACAAA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+AGAACGCTTTGCTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAAGATGTGACTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAATGGAAGAAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGAATTTGTAACCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAATTTGTAGAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGACACACTGTAGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGACACTGTCAAGC-1,CD14 Mono,macrophage,CD14 Mono
+AGACCTGAAGTAGA-1,CD14 Mono,monocyte,CD14 Mono
+AGACCTGACCAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGACCTGAGGAAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGACGTACAGAGGC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AGACGTACCCCTAC-1,B,B cell,B
+AGACGTACCTCTTA-1,CD14 Mono,monocyte,CD14 Mono
+AGACGTACTCGTGA-1,CD16 Mono,macrophage,CD14 Mono
+AGACTGACCATCAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGACTGACCCTTTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGACTTCTCATGCA-1,B,B cell,B
+AGAGATGACAGTCA-1,B,B cell,B
+AGAGATGACTGAAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGAGATGAGGTTTG-1,CD14 Mono,monocyte,CD14 Mono
+AGAGATGATCTCGC-1,B,B cell,B
+AGAGATGATTGTGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGAGCGGAGGCAAG-1,CD14 Mono,monocyte,CD14 Mono
+AGAGGTCTACAGCT-1,Other,lymphocyte,Other
+AGAGTCTGGTCGTA-1,CD16 Mono,macrophage,CD14 Mono
+AGAGTGCTCAGCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAGTGCTCGAATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAGTGCTGTCATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGAGTGCTGTCCTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGAGTGCTGTGTTG-1,B,B cell,B
+AGATATACCCGTAA-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGATATACGATGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGATATACTGTTCT-1,B,B cell,B
+AGATATTGCCTACC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGATATTGGCCAAT-1,CD14 Mono,monocyte,CD14 Mono
+AGATCGTGTCTGGA-1,CD14 Mono,monocyte,CD14 Mono
+AGATCGTGTTTGTC-1,B,B cell,B
+AGATCTCTATCACG-1,B,B cell,B
+AGATTAACGTTCTT-1,CD16 Mono,macrophage,CD14 Mono
+AGATTCCTATCGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGATTCCTCACTTT-1,CD14 Mono,monocyte,CD14 Mono
+AGATTCCTGACGAG-1,CD14 Mono,monocyte,CD14 Mono
+AGATTCCTGTTCAG-1,NK,innate lymphoid cell,NK
+AGCAAAGATATGCG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AGCACAACAGTCTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCACTGAGGGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCACTGATATGCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCACTGATGCTTT-1,DC,dendritic cell,DC
+AGCACTGATTGCGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGCATCGAAGATCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCATCGAAGGGTG-1,B,B cell,B
+AGCATCGAGCTTCC-1,CD14 Mono,macrophage,CD14 Mono
+AGCATCGAGTGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCATCGATAACCG-1,CD14 Mono,monocyte,CD14 Mono
+AGCATGACGATGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCCAATGGGGAGT-1,CD16 Mono,macrophage,CD14 Mono
+AGCCAATGTATCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCCACCTGGATCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCCGGTGCCAATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCCGGTGTGTTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCCGTCTCAATCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCCGTCTGAGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCCTCACGTTCGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCCTCACTGTCAG-1,CD16 Mono,macrophage,CD14 Mono
+AGCCTCTGCAGTTG-1,B,follicular B cell,B
+AGCCTCTGCCAATG-1,NK,innate lymphoid cell,NK
+AGCGAACTGGATCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCGAACTTACTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGATACGGAGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCGATTGAGATCC-1,NK,innate lymphoid cell,NK
+AGCGCCGAATCTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGCCGACAGAGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+AGCGCTCTACCTTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGGCACCGGGAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCGGCTGATGTGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGGGCTTGCCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGTAACATGCTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCGTAACTGAGAA-1,CD14 Mono,monocyte,CD14 Mono
+AGCTCGCTACTGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGCTCGCTCTGCTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCTGAACCATACG-1,CD16 Mono,macrophage,CD14 Mono
+AGCTGAACCTCTCG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGCTGCCTTGGGAG-1,CD14 Mono,classical monocyte,CD14 Mono
+AGCTGCCTTTCATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCTGCCTTTCTGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCTGTGATCCAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCTTTACAAGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGCTTTACACCAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGCTTTACTCTCAT-1,B,B cell,B
+AGGAAATGAGGAGC-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGAACCTCTTAGG-1,CD16 Mono,macrophage,CD14 Mono
+AGGAACCTTGCCTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGAATGATAACGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGAATGATTTGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGAGTCTGGTTTG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AGGAGTCTTGTCAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGATAGACATTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGATAGAGGATTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGATGCTACTAGC-1,B,B cell,B
+AGGATGCTTTAGGC-1,NK,innate lymphoid cell,NK
+AGGCAACTGAAGGC-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGCAGGAGTACCA-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+AGGCCTCTAGTCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGCCTCTCGGAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGCCTCTCGTAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGGACGACGTTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGGACGAGTCAAC-1,NK,innate lymphoid cell,NK
+AGGGACGAGTTGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGGGACGATAGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGGACGATGCATG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGGAGTGAGCCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGGCCACCATACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGGCGCTAACCAC-1,CD14 Mono,macrophage,CD14 Mono
+AGGGCGCTATGGTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGGTGGACAGTCA-1,B,B cell,B
+AGGGTGGACTCAAG-1,CD14 Mono,monocyte,CD14 Mono
+AGGGTGGAGTTGCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGGTTTGTTCATC-1,CD14 Mono,monocyte,CD14 Mono
+AGGTCATGAGTGTC-1,B,B cell,B
+AGGTCATGCTTATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGGTCTGATTCTCA-1,CD16 Mono,macrophage,CD14 Mono
+AGGTGGGAAGAATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGGTGGGAAGTTCG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGGTGTTGGTTACG-1,B,B cell,B
+AGGTTCGAACCTCC-1,CD14 Mono,monocyte,CD14 Mono
+AGGTTCGAACGTAC-1,CD14 Mono,monocyte,CD14 Mono
+AGGTTCGAGGGTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTAAGGAGTTTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTAAGGATTCTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTAATACATCACG-1,NK,innate lymphoid cell,NK
+AGTAATACCGAACT-1,B,B cell,B
+AGTAATTGTCCCAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTACGTGAGGGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTACGTGCTGCAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTACGTGCTTGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTACTCTACGTGT-1,B,follicular B cell,B
+AGTACTCTCAACCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTACTCTCGGTAT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTAGGCTTGCCTC-1,CD16 Mono,macrophage,CD14 Mono
+AGTATAACTTGTCT-1,CD16 Mono,macrophage,CD14 Mono
+AGTATCCTAGAACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTCACGATGAGCT-1,NK,innate lymphoid cell,NK
+AGTCAGACGAATAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTCAGACGCTTAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTCAGACTAGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTCAGACTGCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTCCAGATATCTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTCCAGATTTCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTCGAACCAACCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTCGCCTCCGTAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+AGTCTACTAGGGTG-1,CD14 Mono,monocyte,CD14 Mono
+AGTCTACTTGCATG-1,CD16 Mono,macrophage,CD14 Mono
+AGTCTTACACCACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTCTTACTTCGCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTCTTACTTCGGA-1,Platelet,platelet,Platelet
+AGTGACTGCAACTG-1,CD16 Mono,macrophage,CD14 Mono
+AGTGTTCTAACCTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTGTTCTATAAGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTGTTCTCACTTT-1,CD14 Mono,monocyte,CD14 Mono
+AGTTAAACCACTTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+AGTTATGAACAGTC-1,CD14 Mono,monocyte,CD14 Mono
+AGTTATGACTGAGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTTATGAGTTCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTTCTACCAGCTA-1,CD14 Mono,macrophage,CD14 Mono
+AGTTCTTGAAGCCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTTGTCTACTACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+AGTTTAGATGGTCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTTTCACGGTCTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTTTGCTACAGTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+AGTTTGCTACTGGT-1,NK,innate lymphoid cell,NK
+AGTTTGCTCCAAGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATAAACACAGTGCT-1,B,B cell,B
+ATAAACACCACCAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAACAACATGCTG-1,CD14 Mono,macrophage,CD14 Mono
+ATAACAACGTCTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAACAACTTTGTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATAACATGTACTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAACCCTGTTGGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATAACCCTTGGTAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATAAGTACGAATGA-1,B,B cell,B
+ATAAGTTGGTACGT-1,CD16 Mono,non-classical monocyte,CD16 Mono
+ATAAGTTGTCTAGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATAATCGAGCTGAT-1,B,B cell,B
+ATAATCGATGGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAATGACCTACTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAATGACTCGTGA-1,CD14 Mono,macrophage,CD14 Mono
+ATACAATGTTAGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATACCACTCGTACA-1,CD14 Mono,monocyte,CD14 Mono
+ATACCACTCTAAGC-1,DC,dendritic cell,DC
+ATACCACTGCCAAT-1,NK,innate lymphoid cell,NK
+ATACCGGAATGCTG-1,DC,dendritic cell,DC
+ATACCGGACATTTC-1,CD14 Mono,classical monocyte,CD14 Mono
+ATACCGGACTTCGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATACCGGAGGTGTT-1,CD14 Mono,macrophage,CD14 Mono
+ATACCGGATCTCGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATACCTACGCATCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATACCTTGGGGCAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATACGGACAGACTC-1,CD14 Mono,classical monocyte,CD14 Mono
+ATACGGACCTACTT-1,CD14 Mono,monocyte,CD14 Mono
+ATACGGACGAGGTG-1,B,B cell,B
+ATACGGACTATGCG-1,B,B cell,B
+ATACGGACTCTGGA-1,CD14 Mono,monocyte,CD14 Mono
+ATACGTCTTAACGC-1,CD14 Mono,monocyte,CD14 Mono
+ATACTCTGCTTCGC-1,CD16 Mono,classical monocyte,CD14 Mono
+ATACTCTGGTATGC-1,NK,innate lymphoid cell,NK
+ATAGATACCATGGT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATAGATACGACGAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAGATTGGTGTAC-1,B,follicular B cell,B
+ATAGCCGAACGGAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAGCGTGCAGATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAGCGTGCCCTTG-1,CD14 Mono,monocyte,CD14 Mono
+ATAGCGTGGTATCG-1,CD14 Mono,monocyte,CD14 Mono
+ATAGCGTGTCTCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAGCTCTCTGATG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAGCTCTGAGGTG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATAGGAGAAACAGA-1,CD16 Mono,macrophage,CD14 Mono
+ATAGGCTGTCAGAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAGTCCTAGTGTC-1,CD14 Mono,monocyte,CD14 Mono
+ATAGTCCTTGCATG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATAGTCCTTGTCGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATAGTTGACAACTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATAGTTGACCCTCA-1,CD16 Mono,macrophage,CD14 Mono
+ATAGTTGAGACGTT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATAGTTGATAAGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATATACGAAGCCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATATACGAATTGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATATAGTGGAATGA-1,CD14 Mono,monocyte,CD14 Mono
+ATATGCCTAGATCC-1,CD14 Mono,macrophage,CD14 Mono
+ATATGCCTGGACAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATATGCCTTCTCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATATGCCTTGGTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCAAATGAGCCTA-1,CD14 Mono,classical monocyte,CD14 Mono
+ATCAAATGGGTAAA-1,CD16 Mono,macrophage,CD14 Mono
+ATCAACCTAAACGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCAACCTGAGGAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATCAACCTTCTCTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCAACCTTTGTCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCACACTTTGTCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATCACGGATTGCTT-1,CD14 Mono,macrophage,CD14 Mono
+ATCACGGATTTCGT-1,B,B cell,B
+ATCATCTGACACCA-1,Platelet,platelet,Platelet
+ATCATGCTAGAGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCATGCTGAACCT-1,B,B cell,B
+ATCCAGGACGCTAA-1,CD16 Mono,macrophage,CD14 Mono
+ATCCAGGATGGAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCCATACTCCTTA-1,CD14 Mono,monocyte,CD14 Mono
+ATCCATACTTCATC-1,CD16 Mono,macrophage,CD14 Mono
+ATCCCGTGCAGTCA-1,NK,innate lymphoid cell,NK
+ATCCCGTGCATGCA-1,B,follicular B cell,B
+ATCCCGTGGCTGAT-1,B,B cell,B
+ATCCGCACGCATCA-1,B,B cell,B
+ATCCTAACGACGGA-1,B,B cell,B
+ATCCTAACGCTACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCGACGAAACTGC-1,CD14 Mono,monocyte,CD14 Mono
+ATCGACGAATGACC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCGAGTGGACGTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCGCAGAATCTCT-1,CD16 Mono,macrophage,CD14 Mono
+ATCGCAGAGTGTCA-1,B,B cell,B
+ATCGCCACTGAGGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCGCCTGGGTCAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATCGCCTGTGGCAT-1,B,B cell,B
+ATCGCGCTCAGAGG-1,CD14 Mono,monocyte,CD14 Mono
+ATCGCGCTGGGATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCGCGCTTTTCGT-1,B,B cell,B
+ATCGGAACCAGTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCGGTGAGTCAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCGGTGATTGCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATCGTTTGCCTACC-1,CD14 Mono,monocyte,CD14 Mono
+ATCGTTTGGGTACT-1,CD14 Mono,monocyte,CD14 Mono
+ATCGTTTGTGCCAA-1,CD14 Mono,macrophage,CD14 Mono
+ATCTACACCCGCTT-1,CD14 Mono,classical monocyte,CD14 Mono
+ATCTACACCGGGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCTCAACAGGAGC-1,B,B cell,B
+ATCTCAACCTCGAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATCTCAACCTTGTT-1,CD14 Mono,macrophage,CD14 Mono
+ATCTGGGAAACCAC-1,CD14 Mono,classical monocyte,CD14 Mono
+ATCTGGGAAGTGTC-1,CD14 Mono,monocyte,CD14 Mono
+ATCTGGGATTCCGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCTGTTGAACGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCTGTTGACCTCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATCTGTTGCCTTCG-1,CD16 Mono,non-classical monocyte,CD16 Mono
+ATCTGTTGGTTGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCTTGACACCAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATCTTGACCTCCCA-1,CD14 Mono,monocyte,CD14 Mono
+ATCTTTCTGCATCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCTTTCTGTTTCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATCTTTCTTGTCCC-1,NK,innate lymphoid cell,NK
+ATGAAACTCTGTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATGAAACTGAGGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGAAGGAACAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATGAAGGACCTGTC-1,B,B cell,B
+ATGAAGGACCTTAT-1,B,B cell,B
+ATGAAGGACTAGTG-1,B,B cell,B
+ATGAAGGACTTGCC-1,NK,innate lymphoid cell,NK
+ATGACGTGACGACT-1,B,B cell,B
+ATGACGTGATCGGT-1,CD14 Mono,macrophage,CD14 Mono
+ATGAGAGAAAGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGAGAGAACGCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGAGAGAAGTAGA-1,B,B cell,B
+ATGAGCACACAGCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATGAGCACATCTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGATAACTTCACT-1,NK,natural killer cell,NK
+ATGATATGAAACAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGATATGACTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGATATGAGCACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGATATGGTCATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGATATGGTGCTA-1,NK,innate lymphoid cell,NK
+ATGATATGTTGTCT-1,CD14 Mono,macrophage,CD14 Mono
+ATGCACGAATGTCG-1,B,B cell,B
+ATGCACGACTGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGCACGAGAACCT-1,B,follicular B cell,B
+ATGCACGAGTTCGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGCACGATTGGTG-1,CD14 Mono,macrophage,CD14 Mono
+ATGCAGTGTTACCT-1,B,B cell,B
+ATGCAGTGTTCTAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATGCCAGAACGACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGCCAGACAGTCA-1,CD14 Mono,macrophage,CD14 Mono
+ATGCCGCTTGAACC-1,CD14 Mono,macrophage,CD14 Mono
+ATGCGATGCTATGG-1,CD14 Mono,monocyte,CD14 Mono
+ATGCGATGCTGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGCGATGGTTACG-1,B,B cell,B
+ATGCGCCTTCATTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+ATGCTTTGCGAATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGCTTTGGGCGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATGCTTTGTAGTCG-1,B,B cell,B
+ATGGACACATCGGT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATGGACACGCATCA-1,NK,innate lymphoid cell,NK
+ATGGGTACAACCTG-1,B,B cell,B
+ATGGGTACATCGGT-1,NK,innate lymphoid cell,NK
+ATGGGTACTATTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGGGTACTGGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTAAACACCTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTAAACCCGCTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTAAACGGGATG-1,DC,dendritic cell,DC
+ATGTAAACTCTCCG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATGTAAACTTCACT-1,CD14 Mono,monocyte,CD14 Mono
+ATGTACCTCAGTCA-1,CD8 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATGTACCTTAGTCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTACCTTTATCC-1,CD14 Mono,macrophage,CD14 Mono
+ATGTACCTTTCACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATGTCACTAATGCC-1,CD14 Mono,classical monocyte,CD14 Mono
+ATGTCACTCTGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTCGGAGGTGAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATGTTCACAGTCTG-1,CD14 Mono,monocyte,CD14 Mono
+ATGTTCACCGTAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATGTTGCTTTCAGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATTAACGATGAGAA-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTAACGATGCAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTAAGACTGCAGT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATTACCTGCCTTAT-1,CD14 Mono,monocyte,CD14 Mono
+ATTACCTGGAGGAC-1,CD16 Mono,macrophage,CD14 Mono
+ATTACCTGGGCATT-1,B,B cell,B
+ATTAGATGTTTCAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTATGGAATCTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTCAAGAACGGGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTCAAGACCTTTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTCAGCTCATTGG-1,Platelet,platelet,Platelet
+ATTCCAACCATTGG-1,CD14 Mono,monocyte,CD14 Mono
+ATTCCAACTTAGGC-1,NK,innate lymphoid cell,NK
+ATTCGACTCACTAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTCGACTGAATAG-1,CD14 Mono,monocyte,CD14 Mono
+ATTCGACTTTTGTC-1,CD16 Mono,macrophage,CD14 Mono
+ATTCGGGAAAGGCG-1,CD14 Mono,monocyte,CD14 Mono
+ATTCGGGATTAGGC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+ATTCTTCTGATACC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTGAATGGACGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTGATGAAGGTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTGATGACTGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTGATGAGCGAAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATTGATGATCTATC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTGCACTGACGGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTGCACTGAGAGC-1,CD16 Mono,macrophage,CD14 Mono
+ATTGCACTGGAGCA-1,CD14 Mono,classical monocyte,CD14 Mono
+ATTGCACTTAGCCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTGCACTTGCTTT-1,CD16 Mono,macrophage,CD14 Mono
+ATTGCTTGTTACTC-1,B,B cell,B
+ATTGGTCTGACTAC-1,B,B cell,B
+ATTGGTCTTGTCTT-1,B,B cell,B
+ATTGTAGATTCCCG-1,DC,dendritic cell,DC
+ATTGTAGATTGCAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTGTCTGCGTACA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATTTAGGAACCATG-1,CD16 Mono,macrophage,CD14 Mono
+ATTTAGGACAGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTTCCGAGATGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTTCCGAGTGCTA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+ATTTCGTGTATGGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+ATTTCTCTACTTTC-1,CD16 Mono,macrophage,CD14 Mono
+ATTTCTCTAGCAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTTCTCTCACTTT-1,CD16 Mono,macrophage,CD14 Mono
+ATTTCTCTTCCCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+ATTTGCACAAGATG-1,CD14 Mono,macrophage,CD14 Mono
+CAAAGCACAGCTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAAAGCACCGTAAC-1,B,follicular B cell,B
+CAAAGCACGGTAAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAAGCTGAAAGTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAAGCTGTTGCTT-1,CD14 Mono,monocyte,CD14 Mono
+CAAATATGTGACAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAAATTGAGGGCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAAATTGATGGAGG-1,CD14 Mono,macrophage,CD14 Mono
+CAACCAGAAAAGTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAACCAGAAGTGCT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CAACCAGAGTTCAG-1,CD14 Mono,monocyte,CD14 Mono
+CAACCAGATAGAAG-1,CD14 Mono,macrophage,CD14 Mono
+CAACCGCTGTTCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAACCGCTTTGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAACGATGCGCAAT-1,CD16 Mono,macrophage,CD14 Mono
+CAACGTGACTCCAC-1,CD14 Mono,monocyte,CD14 Mono
+CAACGTGAGCCATA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAACGTGATCAAGC-1,CD14 Mono,monocyte,CD14 Mono
+CAAGAAGACCACAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAGAAGACGTCTC-1,CD14 Mono,macrophage,CD14 Mono
+CAAGAAGATTCTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAAGACTGACCTGA-1,B,B cell,B
+CAAGACTGAGTAGA-1,B,B cell,B
+CAAGCTGACCATAG-1,CD16 Mono,macrophage,CD14 Mono
+CAAGCTGATCTATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAGGACTGTTCAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAGGACTTCTTTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAAGGTTGCTCCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAAGGTTGTCATTC-1,B,B cell,B
+CAAGGTTGTCTGGA-1,NK,innate lymphoid cell,NK
+CAAGTCGAAACAGA-1,B,B cell,B
+CAAGTCGATAGCGT-1,CD14 Mono,macrophage,CD14 Mono
+CAATAAACGCCATA-1,CD14 Mono,monocyte,CD14 Mono
+CAATAATGAACTGC-1,CD14 Mono,monocyte,CD14 Mono
+CAATATGACATGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAATATGACCTTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAATATGACGTTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAATATGAGGAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAATCGGAGAAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAATCTACTGACTG-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAATTCACCCAACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAATTCACGATAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAATTCACTTGTGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAATTCTGCTTGTT-1,CD14 Mono,monocyte,CD14 Mono
+CAATTCTGGCGTAT-1,CD14 Mono,macrophage,CD14 Mono
+CACAACGATACGAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACAATCTTGTTCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACAATCTTTCCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACACCTGCTTGAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACACCTGTATGGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACAGAACCCTTGC-1,B,lymphocyte,Other
+CACAGAACCTGATG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CACAGATGGGATTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACAGATGGTTTCT-1,CD14 Mono,monocyte,CD14 Mono
+CACAGCCTGATACC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CACAGCCTTGCCAA-1,CD16 Mono,macrophage,CD14 Mono
+CACAGCCTTGTAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACAGTGATGAAGA-1,CD14 Mono,monocyte,CD14 Mono
+CACATACTACAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACATGGAACACGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACATGGAAGTCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACCACTGCCAACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACCACTGGCGAAG-1,NK,innate lymphoid cell,NK
+CACCCATGTTCTGT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+CACCGGGAATCGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACCGGGACGAGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCGGGACGTGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACCGGGACTTCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCGGGACTTGCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCGGGATTCGGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCGTACTAAGGA-1,B,B cell,B
+CACCGTACTAGCGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACCTGACACCCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCTGACCAGAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACCTGACCTCAAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACCTGACGAAAGT-1,B,B cell,B
+CACCTGACTCGTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACGAAACTTCCGC-1,B,follicular B cell,B
+CACGACCTCGATAC-1,B,B cell,B
+CACGCTACAGAAGT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CACGCTACTGTTCT-1,B,follicular B cell,B
+CACGCTACTTGACG-1,CD14 Mono,classical monocyte,CD14 Mono
+CACGGGACAGAGTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACGGGACATAAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACGGGACGTAGGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CACGGGTGCTTCGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACGGGTGGAGGAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACGGGTGTGTTTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CACTAACTCCTAAG-1,B,B cell,B
+CACTAACTGAAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACTAGGATGATGC-1,B,B cell,B
+CACTATACCCCGTT-1,B,B cell,B
+CACTATACGTTTGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CACTGAGACAGTCA-1,CD14 Mono,macrophage,CD14 Mono
+CACTGCACTTCATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACTGCTGAGACTC-1,CD16 Mono,macrophage,CD14 Mono
+CACTGCTGGAAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CACTTAACCGAATC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CACTTAACCGTACA-1,B,B cell,B
+CACTTTGACTCTAT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+CACTTTGAGCTGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGAAGCTCTCAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGACATGAACGGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAGACATGTCGACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGACCCTAAGGTA-1,CD16 Mono,macrophage,CD14 Mono
+CAGACCCTAATGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGACCCTAGGAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGACTGAGTATGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGATCGAATGTCG-1,B,B cell,B
+CAGATCGACCTGAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGATCGATATGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGATGACATTCTC-1,NK,innate lymphoid cell,NK
+CAGCAATGCCTTCG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAGCAATGGAGGGT-1,NK,innate lymphoid cell,NK
+CAGCAATGGTGCTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAGCAATGTCTACT-1,CD14 Mono,monocyte,CD14 Mono
+CAGCAATGTGACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCAATGTGAGGG-1,CD14 Mono,macrophage,CD14 Mono
+CAGCACCTAAGCCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCACCTAGGCGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGCACCTGTAGGG-1,CD14 Mono,monocyte,CD14 Mono
+CAGCATGACAACCA-1,CD14 Mono,monocyte,CD14 Mono
+CAGCATGAGACGTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGCCTACCCAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCCTTGCTACCC-1,CD14 Mono,monocyte,CD14 Mono
+CAGCCTTGGGGACA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CAGCGGACACCCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCGGACCTTTAC-1,NK,innate lymphoid cell,NK
+CAGCGTCTAAAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCGTCTTATCGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGCTAGATGTGAC-1,CD14 Mono,macrophage,CD14 Mono
+CAGCTCTGAGGCGA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CAGCTCTGCAAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGCTCTGTCGTAG-1,CD14 Mono,classical monocyte,CD14 Mono
+CAGCTCTGTGTGGT-1,NK,innate lymphoid cell,NK
+CAGGAACTAACTGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGGAACTCTCAGA-1,CD14 Mono,macrophage,CD14 Mono
+CAGGCCGAACACCA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CAGGCCGAACACGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGGCCGAACGACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGGCCGAATCTCT-1,CD16 Mono,macrophage,CD14 Mono
+CAGGCCGACTAGCA-1,B,B cell,B
+CAGGGCACCATACG-1,B,B cell,B
+CAGGGCACCCAACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAGGGCACTCCCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGGTAACAGACTC-1,CD14 Mono,monocyte,CD14 Mono
+CAGGTATGAGTCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGGTATGTGCTTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGGTTGAGGATCT-1,B,B cell,B
+CAGTGATGGACGGA-1,B,B cell,B
+CAGTGATGGCTAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGTGATGGGACAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGTGATGTAAGGA-1,B,B cell,B
+CAGTGATGTACGCA-1,B,follicular B cell,B
+CAGTGTGAACACGT-1,CD8 T,natural killer cell,NK
+CAGTGTGATGTCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CAGTTACTAAGGTA-1,B,B cell,B
+CAGTTACTGATAGA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CAGTTGGAAAGAGT-1,CD16 Mono,macrophage,CD14 Mono
+CAGTTGGACATACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CAGTTTACACACGT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CAGTTTACCCCAAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATAAAACGGAGCA-1,CD14 Mono,macrophage,CD14 Mono
+CATAAATGAACTGC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CATAACCTTCTCCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATACTACCTCGAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CATACTACCTGAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATACTACGTACCA-1,CD14 Mono,monocyte,CD14 Mono
+CATACTTGGGTTAC-1,CD16 Mono,macrophage,CD14 Mono
+CATAGTCTAATCGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATAGTCTCACTTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CATATAGACTAAGC-1,DC,dendritic cell,DC
+CATATAGATCAGGT-1,B,B cell,B
+CATCAACTAGAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATCAACTCCCTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATCAGGACTTCCG-1,NK,innate lymphoid cell,NK
+CATCAGGATAGCCA-1,NK,innate lymphoid cell,NK
+CATCAGGATCCTAT-1,CD16 Mono,macrophage,CD14 Mono
+CATCAGGATGCACA-1,CD14 Mono,classical monocyte,CD14 Mono
+CATCAGGATTTCGT-1,CD14 Mono,macrophage,CD14 Mono
+CATCATACCGCATA-1,CD14 Mono,monocyte,CD14 Mono
+CATCATACGGAGCA-1,B,B cell,B
+CATCATACTCAAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATCGCTGGGATCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATCGCTGTGGCAT-1,B,B cell,B
+CATCGGCTATGCTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATCGGCTTTGGCA-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATCTCCTATGTGC-1,B,B cell,B
+CATCTCCTCGAACT-1,CD16 Mono,classical monocyte,CD14 Mono
+CATGAGACACGGGA-1,B,B cell,B
+CATGAGACGTTGAC-1,NK,innate lymphoid cell,NK
+CATGAGACTCGCCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATGCCACGGGTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATGCCACTGCCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATGCGCTAGTCAC-1,CD16 Mono,macrophage,CD14 Mono
+CATGCGCTCAGATC-1,CD14 Mono,monocyte,CD14 Mono
+CATGCGCTTTGCAG-1,CD16 Mono,macrophage,CD14 Mono
+CATGGCCTAGGGTG-1,CD14 Mono,monocyte,CD14 Mono
+CATGGCCTGTGCAT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATGTACTATCGTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATGTTACAGTCGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATGTTACCTGAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATGTTTGGGGATG-1,CD14 Mono,monocyte,CD14 Mono
+CATTACACACGGAG-1,B,B cell,B
+CATTACACCAACTG-1,NK,innate lymphoid cell,NK
+CATTACACGGAGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CATTACACTACTCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTAGCTCCACAA-1,CD14 Mono,monocyte,CD14 Mono
+CATTGACTAGCGGA-1,CD14 Mono,monocyte,CD14 Mono
+CATTGGGACTCGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATTGTACAGCGTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTGTACTCGATG-1,B,B cell,B
+CATTGTACTTATCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CATTGTACTTTGCT-1,CD16 Mono,macrophage,CD14 Mono
+CATTGTTGCTAGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATTTCGACTCTAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTTCGAGATACC-1,NK,innate lymphoid cell,NK
+CATTTGACCACACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTTGACCCTGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTTGTGACGACT-1,B,B cell,B
+CATTTGTGCATTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CATTTGTGCGGAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CATTTGTGGGATCT-1,B,B cell,B
+CCAAAGTGCTACGA-1,CD14 Mono,classical monocyte,CD14 Mono
+CCAAAGTGTGAGAA-1,CD14 Mono,monocyte,CD14 Mono
+CCAACCTGAAGTAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCAACCTGACGTAC-1,CD14 Mono,monocyte,CD14 Mono
+CCAACCTGTTCGCC-1,CD14 Mono,classical monocyte,CD14 Mono
+CCAAGAACCCAATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAAGAACGTAGCT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CCAAGAACGTGTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAAGAACTACTGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCAAGAACTCCTAT-1,B,B cell,B
+CCAAGATGTCATTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAAGATGTTTCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAAGTGAGGAACG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCAAGTGATCAAGC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CCAATGGAACAGCT-1,CD14 Mono,macrophage,CD14 Mono
+CCAATTTGAACGTC-1,CD14 Mono,monocyte,CD14 Mono
+CCACCATGAACGTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCACCATGATCGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCACCATGGACGAG-1,CD16 Mono,macrophage,CD14 Mono
+CCACCATGGGGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCACCATGTCCTGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCACTGACCCGCTT-1,CD14 Mono,monocyte,CD14 Mono
+CCACTGTGGGAAGC-1,CD14 Mono,macrophage,CD14 Mono
+CCACTGTGTGTAGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCACTTCTCGGGAA-1,CD14 Mono,classical monocyte,CD14 Mono
+CCAGAAACCCTGTC-1,B,B cell,B
+CCAGAAACGAACTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCAGAAACGGTCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGACCTCTGAGT-1,CD14 Mono,monocyte,CD14 Mono
+CCAGACCTTGTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGCACTGCGATT-1,CD16 Mono,macrophage,CD14 Mono
+CCAGCGGAAAGGCG-1,CD14 Mono,monocyte,CD14 Mono
+CCAGCGGACGACTA-1,CD14 Mono,monocyte,CD14 Mono
+CCAGCGGATGGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGCTACACAGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGCTACCAGCTA-1,B,B cell,B
+CCAGGTCTACACCA-1,B,B cell,B
+CCAGGTCTAGCATC-1,CD14 Mono,monocyte,CD14 Mono
+CCAGGTCTATGGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGTCACACTGGT-1,CD14 Mono,monocyte,CD14 Mono
+CCAGTCACACTGTG-1,B,B cell,B
+CCAGTCACGTTGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCAGTCTGCGGAGA-1,Other,B cell,B
+CCAGTGCTAACCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCAGTGCTCGTAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCATCCGAAAGCAA-1,CD4 T,"CD8-positive, alpha-beta T cell",CD8 T
+CCATCCGAACGACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCATCCGAAGGTTC-1,B,B cell,B
+CCATCCGATTCGCC-1,CD14 Mono,macrophage,CD14 Mono
+CCATCGTGAACGGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CCATCGTGCTAGAC-1,CD16 Mono,macrophage,CD14 Mono
+CCCAACACCTCGCT-1,B,B cell,B
+CCCAACACGCATCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCCAACACTTTGTC-1,CD14 Mono,monocyte,CD14 Mono
+CCCAACTGCAATCG-1,CD14 Mono,monocyte,CD14 Mono
+CCCAGACTGCCTTC-1,CD14 Mono,classical monocyte,CD14 Mono
+CCCAGACTGGTTTG-1,B,B cell,B
+CCCAGACTTTCGCC-1,CD16 Mono,macrophage,CD14 Mono
+CCCAGTTGCAGTTG-1,CD14 Mono,monocyte,CD14 Mono
+CCCAGTTGGGTACT-1,CD8 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CCCAGTTGTCTATC-1,B,B cell,B
+CCCGATTGTGTTTC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CCCGGAGAAGGGTG-1,CD14 Mono,monocyte,CD14 Mono
+CCCTACGAATTGGC-1,CD14 Mono,monocyte,CD14 Mono
+CCCTAGTGCAAAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCCTCAGACACTTT-1,B,B cell,B
+CCCTCAGACGAGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCCTCAGAGGTCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCCTGAACTAAAGG-1,B,B cell,B
+CCCTGATGCAACCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCCTGATGCAAGCT-1,B,B cell,B
+CCCTTACTAACCAC-1,CD14 Mono,monocyte,CD14 Mono
+CCCTTACTGCAGTT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+CCGAAAACCTTGTT-1,CD16 Mono,macrophage,CD14 Mono
+CCGACACTGGTTTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCGACTACCCAGTA-1,CD14 Mono,monocyte,CD14 Mono
+CCGACTACCGTGTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCGACTACTGAGGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCGATAGACCTAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCGATAGAGTTGGT-1,CD14 Mono,monocyte,CD14 Mono
+CCGCGAGACACACA-1,CD14 Mono,monocyte,CD14 Mono
+CCGCGAGAGGTTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCGCTATGGGACGA-1,B,follicular B cell,B
+CCGCTATGTGCAAC-1,CD14 Mono,monocyte,CD14 Mono
+CCGCTATGTGCACA-1,CD14 Mono,macrophage,CD14 Mono
+CCGGTACTGTCCTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCGTACACAAGCAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCGTACACAGCGTT-1,B,B cell,B
+CCGTACACGTCATG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCGTACACGTTGGT-1,CD14 Mono,monocyte,CD14 Mono
+CCGTACACTAACGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTAAACTTTCGTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCTAAGGACCCAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTAAGGACTAGCA-1,CD14 Mono,monocyte,CD14 Mono
+CCTAAGGAGGGCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTAAGGATGATGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTAAGGATGTCAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTACCGACTCTTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCTACCGAGGGATG-1,B,B cell,B
+CCTAGAGAGGTGAG-1,B,B cell,B
+CCTATAACCAAAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTATAACGAGACG-1,CD16 Mono,non-classical monocyte,CD16 Mono
+CCTATAACTCAGAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCTATAACTGCATG-1,CD16 Mono,macrophage,CD14 Mono
+CCTCGAACACTTTC-1,NK,innate lymphoid cell,NK
+CCTCGAACCCGTAA-1,CD14 Mono,monocyte,CD14 Mono
+CCTCGAACGTATCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTCGAACTTACTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTCTACTCTTCGC-1,CD14 Mono,monocyte,CD14 Mono
+CCTCTACTGGCATT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTGACTGAAGTAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTGACTGGGGAGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CCTGACTGTGTCTT-1,B,B cell,B
+CCTGCAACACGTTG-1,CD14 Mono,monocyte,CD14 Mono
+CCTGGACTCGTGAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CCTTAATGCCCAAA-1,B,B cell,B
+CCTTAATGTTCTAC-1,CD16 Mono,macrophage,CD14 Mono
+CCTTCACTACGACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CCTTCACTCAGTCA-1,B,B cell,B
+CCTTCACTGGAGTG-1,CD14 Mono,macrophage,CD14 Mono
+CCTTTAGATTCATC-1,CD14 Mono,macrophage,CD14 Mono
+CGAACATGCCCTAC-1,CD14 Mono,monocyte,CD14 Mono
+CGAACATGTCAGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGAAGACTGGAACG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAAGACTGTTACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGAAGGGAAACCTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAAGGGATCCGAA-1,B,B cell,B
+CGAAGTACCAACTG-1,B,B cell,B
+CGAATCGAGGAGCA-1,CD14 Mono,macrophage,CD14 Mono
+CGAATCGAGGAGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGACAAACCCATAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACAAACCGACAT-1,B,B cell,B
+CGACCACTAAAGTG-1,NK,innate lymphoid cell,NK
+CGACCACTGCCAAT-1,NK,innate lymphoid cell,NK
+CGACCGGAAGGTCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGACCGGATGGAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACCTTGCTAGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACCTTGGCAAGG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGACGTCTATCGTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGACGTCTCGTGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACGTCTGAGGCA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGACTCACGTCGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACTCACGTTGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGACTCTGTGTGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGACTGCTTCCTCG-1,CD14 Mono,monocyte,CD14 Mono
+CGAGAACTAAGGCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGAACTACGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGAGAACTTGTTCT-1,CD14 Mono,classical monocyte,CD14 Mono
+CGAGATTGGACACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGATTGGCCATA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGCCGAACACCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGCCGACGACAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGCCGAGGCGAA-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGAGCGTGCTCCAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGCGTGGATACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGAGCGTGTATGCG-1,CD14 Mono,monocyte,CD14 Mono
+CGAGGAGACCTCCA-1,B,B cell,B
+CGAGGAGATGTCGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGAGGCACCTATGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGGCACTATGCG-1,CD14 Mono,monocyte,CD14 Mono
+CGAGGCACTCTTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGGCTGACGCTA-1,NK,innate lymphoid cell,NK
+CGAGGCTGGCAGTT-1,CD14 Mono,macrophage,CD14 Mono
+CGAGGGCTACGACT-1,B,B cell,B
+CGAGGGCTCGAATC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGAGTATGTCACCC-1,CD16 Mono,macrophage,CD14 Mono
+CGATACGAACAGTC-1,CD14 Mono,monocyte,CD14 Mono
+CGATACGACAGGAG-1,Other,lymphocyte,Other
+CGATACGATTCACT-1,B,B cell,B
+CGATAGACCCGTAA-1,CD14 Mono,monocyte,CD14 Mono
+CGATAGACCGTACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGATAGACGTAGGG-1,CD14 Mono,monocyte,CD14 Mono
+CGATAGACTGTTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGATCAGAAGAACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGATCAGAGAGGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGATCAGAGGTACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGATCAGATGTGAC-1,DC,follicular B cell,B
+CGATCCACCGGGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGATCCACTTCCAT-1,B,B cell,B
+CGCAAATGCTCGAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGCAACCTCCTTGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCAACCTGGACGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCACGGAGGACGA-1,B,follicular B cell,B
+CGCACGGATCTTTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCACTACAGAATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCACTACAGCCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCACTACATTGGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGCACTACTCGCCT-1,B,B cell,B
+CGCACTACTCGTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCACTTGTCACGA-1,CD14 Mono,macrophage,CD14 Mono
+CGCAGGACAGATCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCAGGACCTACTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCAGGACTTGTCT-1,CD16 Mono,macrophage,CD14 Mono
+CGCAGGTGCACTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCAGGTGCCATAG-1,CD16 Mono,macrophage,CD14 Mono
+CGCAGGTGGGAACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCATAGATCACGA-1,CD14 Mono,macrophage,CD14 Mono
+CGCCATACTGCAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCCATTGAGAGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCCATTGCTATGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCCATTGGAGACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCCATTGGAGCAG-1,B,B cell,B
+CGCCATTGTACTGG-1,B,B cell,B
+CGCCGAGAGCTTAG-1,NK,innate lymphoid cell,NK
+CGCCTAACGAATGA-1,DC,dendritic cell,DC
+CGCCTAACTGCTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCGAGACACAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCGAGACAGGTCT-1,B,B cell,B
+CGCGAGACGCTACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCGATCTCAGTCA-1,CD14 Mono,monocyte,CD14 Mono
+CGCGATCTGTTGAC-1,CD14 Mono,macrophage,CD14 Mono
+CGCGATCTTTCTTG-1,B,B cell,B
+CGCGGATGGCCAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCTAAGAATGTCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCTAAGACAACTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGCTAAGACCCTTG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CGCTACTGAACAGA-1,CD14 Mono,monocyte,CD14 Mono
+CGCTACTGAGAACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGCTACTGTGAGCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGCTACTGTTCCCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGCTCATGCATTTC-1,CD14 Mono,monocyte,CD14 Mono
+CGGAATTGCACTAG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGGAATTGGTTTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGAATTGTGGAGG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGGACCGATGCGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGACCGATGGGAG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CGGACTCTAAACAG-1,B,B cell,B
+CGGACTCTCCAATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGACTCTCCTCGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGAGGCTATTCCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGAGGCTTGGATC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGATAACAACGAA-1,CD14 Mono,monocyte,CD14 Mono
+CGGATAACAGCTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGATAACTCAGTG-1,CD14 Mono,macrophage,CD14 Mono
+CGGCACGAACTCAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGCACGAAGGGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGGCACGACTACGA-1,CD16 Mono,macrophage,CD14 Mono
+CGGCATCTTAGAAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CGGCATCTTCGTAG-1,CD14 Mono,monocyte,CD14 Mono
+CGGCCAGAAAGGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGCCAGAGAGGCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGCGAACCAGTCA-1,CD16 Mono,macrophage,CD14 Mono
+CGGCGAACGACAAA-1,NK,innate lymphoid cell,NK
+CGGCGAACGGTCTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGGCGAACTACTTC-1,NK,innate lymphoid cell,NK
+CGGGACTGCGTGTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGGACTGGAATAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGGCATGACCCAA-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+CGGGCATGTCTCTA-1,NK,innate lymphoid cell,NK
+CGGGCATGTTGTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGTAAACTCGCAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGGTCACTGTTTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGGTCACTTACTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTAACGAATCAGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGTAACGATCGCCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGTACCACACACAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTACCACACGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTACCACCTCATT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGTACCACGCTACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGTACCACGGAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTACCTGGCATCA-1,NK,innate lymphoid cell,NK
+CGTAGCCTCTCTCG-1,CD14 Mono,monocyte,CD14 Mono
+CGTAGCCTGCGAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTAGCCTGTATGC-1,CD16 Mono,macrophage,CD14 Mono
+CGTCAAGAAAGGTA-1,CD14 Mono,macrophage,CD14 Mono
+CGTCAAGAACGTGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTCAAGACAGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTCAAGACAGGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGTCCATGCTCTTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CGTCGACTTTCCGC-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+CGTGATGACGCTAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGTGATGAGGTTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGTGCACTTATGGC-1,CD14 Mono,monocyte,CD14 Mono
+CGTGTAGAAAAACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTGTAGACGATAC-1,NK,natural killer cell,NK
+CGTGTAGAGTTACG-1,NK,innate lymphoid cell,NK
+CGTGTAGAGTTCAG-1,CD14 Mono,macrophage,CD14 Mono
+CGTGTAGATTCGGA-1,NK,innate lymphoid cell,NK
+CGTTAGGAAACCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CGTTAGGATCATTC-1,CD14 Mono,monocyte,CD14 Mono
+CGTTATACCCTGAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CGTTTAACTGGTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTAAACCTCTGACA-1,NK,innate lymphoid cell,NK
+CTAAACCTGTGCAT-1,B,B cell,B
+CTAACACTAACGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTAACACTAGTGCT-1,CD14 Mono,macrophage,CD14 Mono
+CTAACGGAACCGAT-1,NK,innate lymphoid cell,NK
+CTAACGGATTTCTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAACTACGGCAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTAAGGACACCATG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAAGGACCGTTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAAGGACGCCATA-1,CD14 Mono,monocyte,CD14 Mono
+CTAAGGTGCCTAAG-1,B,B cell,B
+CTAAGGTGTTGCAG-1,CD8 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAAGGTGTTTCTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTAATAGAGCTATG-1,CD4 T,"CD8-positive, alpha-beta T cell",CD8 T
+CTAATGCTTGTGGT-1,CD14 Mono,monocyte,CD14 Mono
+CTACAACTCCCGTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTACCTCTCAACCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTACGCACACCTAG-1,CD16 Mono,macrophage,CD14 Mono
+CTACGCACTCTCCG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CTACGCACTGGTCA-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTACGGCTTTCTTG-1,CD14 Mono,monocyte,CD14 Mono
+CTACTATGAACCAC-1,CD14 Mono,monocyte,CD14 Mono
+CTACTATGATGTGC-1,CD14 Mono,monocyte,CD14 Mono
+CTACTATGCTAAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTACTATGTAAAGG-1,B,B cell,B
+CTACTCCTATGTCG-1,NK,innate lymphoid cell,NK
+CTACTCCTGCCATA-1,CD14 Mono,macrophage,CD14 Mono
+CTAGAGACACTTTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAGAGACAGCATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTAGAGACTTTGGG-1,CD16 Mono,macrophage,CD14 Mono
+CTAGATCTCTCTAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTAGATCTTCGACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTAGGATGAGCCTA-1,B,plasmablast,B
+CTAGGATGATCGTG-1,B,B cell,B
+CTAGGCCTCTCAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTAGGTGATGGTTG-1,CD16 Mono,macrophage,CD14 Mono
+CTAGTTACCAGAGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTAGTTACCGCATA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTAGTTACGAAACA-1,NK,innate lymphoid cell,NK
+CTAGTTTGAGTACC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTATAAGATCGTTT-1,B,B cell,B
+CTATACTGAGGTTC-1,CD14 Mono,monocyte,CD14 Mono
+CTATACTGCCAGTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTATACTGCGCTAA-1,CD14 Mono,macrophage,CD14 Mono
+CTATACTGCTACGA-1,NK,innate lymphoid cell,NK
+CTATACTGTCTCAT-1,NK,innate lymphoid cell,NK
+CTATACTGTTCGTT-1,CD4 T,hematopoietic stem cell,Other
+CTATAGCTGTCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATAGCTTCGCTC-1,CD14 Mono,macrophage,CD14 Mono
+CTATAGCTTGCCTC-1,CD14 Mono,macrophage,CD14 Mono
+CTATCAACGAACTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTATCAACGCAGAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTATCAACTTTGGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTATCCCTCCACCT-1,CD14 Mono,monocyte,CD14 Mono
+CTATGTACGAGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATGTACGCTTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATGTACTGTTTC-1,B,"CD4-positive, alpha-beta T cell",CD4 T
+CTATGTTGAAAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATGTTGTCCTCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATGTTGTCTCGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTATTGACAAACGA-1,CD14 Mono,monocyte,CD14 Mono
+CTATTGACACTGGT-1,CD14 Mono,macrophage,CD14 Mono
+CTATTGACGGTGAG-1,CD16 Mono,macrophage,CD14 Mono
+CTATTGTGGCAAGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCAATTGGTTCAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTCAATTGGTTGCA-1,CD14 Mono,monocyte,CD14 Mono
+CTCAGAGATAGAAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTCAGCACTCTAGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCAGCACTGAACC-1,CD14 Mono,classical monocyte,CD14 Mono
+CTCAGCACTTGCAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCAGCTGAACCTG-1,CD14 Mono,macrophage,CD14 Mono
+CTCAGCTGCAGTTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCAGCTGTTTCTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCAGGCTCGTTGA-1,CD16 Mono,macrophage,CD14 Mono
+CTCAGGCTGCTAAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTCATTGACCTTAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTCATTGATGCTTT-1,CD16 Mono,macrophage,CD14 Mono
+CTCCACGAGAGATA-1,DC,dendritic cell,DC
+CTCCATCTCTTAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTCCATCTGACGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTCCGAACAAGTGA-1,CD16 Mono,macrophage,CD14 Mono
+CTCCTACTGCCTTC-1,CD14 Mono,monocyte,CD14 Mono
+CTCGAAGATGTGGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCGAAGATTAGGC-1,CD14 Mono,monocyte,CD14 Mono
+CTCGACTGCTCTAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTCGACTGGGTGAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTCGACTGGTTGAC-1,NK,innate lymphoid cell,NK
+CTCGAGCTCTGGAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCGCATGACTTTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCGCATGCTTAGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTCTAAACCTCGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTCTAAACGGCGAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTCTAATGTCCAAG-1,CD14 Mono,monocyte,CD14 Mono
+CTGAACGACAGTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGAACGATGAGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGAAGACCCAACA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTGAAGACGTGCAT-1,B,B cell,B
+CTGAAGTGAAGCCT-1,CD16 Mono,non-classical monocyte,CD16 Mono
+CTGAAGTGCAGCTA-1,B,B cell,B
+CTGAAGTGGCTATG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTGAAGTGTCCAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGAATCTGAATAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGACAGAATCGTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGACCACAGCAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGAGAACCGGGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGAGAACGTAAAG-1,NK,innate lymphoid cell,NK
+CTGATACTAGTAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGATTTGGTGTTG-1,CD14 Mono,classical monocyte,CD14 Mono
+CTGCAGCTAACCGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGCAGCTGACACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGCAGCTGGATTC-1,CD16 Mono,macrophage,CD14 Mono
+CTGCAGCTTGGCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGCCAACAGGAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGCCAACCAGCTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTGCCAACTAACCG-1,CD14 Mono,macrophage,CD14 Mono
+CTGCCAACTGCTCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGCCAACTTGCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTGCCAACTTGCTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGCGACTCCACCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGGAAACAAACGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGGAAACATCGAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTGGATGACTGGAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGGATGACTTGTT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+CTGGATGATGTGAC-1,B,B cell,B
+CTGGCACTCAAGCT-1,CD14 Mono,monocyte,CD14 Mono
+CTGGCACTGGACAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGTAACTAACCAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTGTAACTAGCGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGTATACGTAAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGTATACGTACGT-1,CD14 Mono,monocyte,CD14 Mono
+CTGTATACGTTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTGTGAGACAACCA-1,CD16 Mono,macrophage,CD14 Mono
+CTGTGAGACCTTGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTGTGAGACGAACT-1,CD14 Mono,classical monocyte,CD14 Mono
+CTGTGAGACTGTAG-1,CD14 Mono,monocyte,CD14 Mono
+CTTAAAGAACCTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTAACACCTGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTAACACGAGCTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTAACACTATCGG-1,B,B cell,B
+CTTAAGCTACCTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTAAGCTAGTACC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTAAGCTCATCAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTAAGCTCCGCTT-1,B,follicular B cell,B
+CTTAAGCTTCCTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTACAACTAACGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTACAACTCCCGT-1,CD14 Mono,macrophage,CD14 Mono
+CTTACTGACGTACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTAGACTAAACGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTAGGGACTTGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTAGGGAGAATCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTATCGACTCATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTCACCTACCTGA-1,CD16 Mono,macrophage,CD14 Mono
+CTTCATGAAGCATC-1,B,B cell,B
+CTTCATGAAGTACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTCATGACCGAAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTGAACTACGCAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTGATTGAGGTTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTGATTGATCTTC-1,Platelet,monocyte,CD14 Mono
+CTTGATTGCATTCT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+CTTGATTGTTTCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTGTATGACACCA-1,B,B cell,B
+CTTGTATGCGCAAT-1,B,B cell,B
+CTTTACGAGCGAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTAGACCGTGAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+CTTTAGACGAGACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTAGACGATACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTAGACGTTGGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTTAGACTCATTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTTAGTGACGGGA-1,NK,innate lymphoid cell,NK
+CTTTAGTGGGTGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTCAGAGAAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTGATGAGCACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTGATGTCTAGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+CTTTGATGTGTCCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+CTTTGATGTGTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAACAGAACTACG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GAAACAGAATCACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAAACAGACATTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAACCTGATCGTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAAACCTGATGCCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAACCTGCTTATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAACCTGGACTAC-1,CD16 Mono,macrophage,CD14 Mono
+GAAACCTGTGCTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAAGATGATTTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAAGATGCTGATG-1,CD16 Mono,macrophage,CD14 Mono
+GAAAGATGCTTCGC-1,CD14 Mono,monocyte,CD14 Mono
+GAAAGATGTAAGGA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GAAAGATGTTTGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAAAGCCTACGTTG-1,B,B cell,B
+GAAAGTGAAAGTGA-1,DC,dendritic cell,DC
+GAAAGTGACCACAA-1,CD14 Mono,monocyte,CD14 Mono
+GAAAGTGACTCAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAATACTACCAAC-1,CD14 Mono,classical monocyte,CD14 Mono
+GAAATACTCTTAGG-1,B,B cell,B
+GAAATACTTCCTCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAACACACGTGCAT-1,CD14 Mono,monocyte,CD14 Mono
+GAACACACTGCCTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAACAGCTAACTGC-1,CD14 Mono,macrophage,CD14 Mono
+GAACAGCTCTCAGA-1,CD16 Mono,macrophage,CD14 Mono
+GAACCAACCACAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAACCAACTTCCGC-1,NK,innate lymphoid cell,NK
+GAACCTGAACGTGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAACCTGAGAGACG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GAACCTGATGAACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAACGGGATACTTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAACGTTGACGGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAACTGTGACCTGA-1,CD16 Mono,macrophage,CD14 Mono
+GAACTGTGCCAGTA-1,CD14 Mono,monocyte,CD14 Mono
+GAAGAATGCAATCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAAGCGGACCTATT-1,CD14 Mono,monocyte,CD14 Mono
+GAAGCTACGAATGA-1,CD14 Mono,monocyte,CD14 Mono
+GAAGCTACGGTTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAGGGTGAAAGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAGGGTGCTTAGG-1,CD14 Mono,monocyte,CD14 Mono
+GAAGGTCTGAAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAGGTCTGTTGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAAGGTCTTAAAGG-1,DC,dendritic cell,DC
+GAAGTAGACTCCCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAAGTAGATCCAAG-1,CD16 Mono,macrophage,CD14 Mono
+GAAGTCACCCTCGT-1,CD14 Mono,monocyte,CD14 Mono
+GAAGTCACCCTGTC-1,B,B cell,B
+GAAGTCTGTCGCAA-1,B,follicular B cell,B
+GAAGTCTGTTCTGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAAGTGCTAAACGA-1,NK,innate lymphoid cell,NK
+GAAGTGCTCCGCTT-1,CD14 Mono,monocyte,CD14 Mono
+GAAGTGCTTAACCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAATGCACCCTAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAATGCACCTTCGC-1,NK,innate lymphoid cell,NK
+GAATGCTGCGGTAT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAATGGCTAAGATG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GAATTAACGATAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAATTAACGGTCAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAATTAACGTCGTA-1,NK,innate lymphoid cell,NK
+GAATTAACTGAAGA-1,B,B cell,B
+GACAACACAGGCGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACAACACATCGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACAACACTCGCCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACAACTGAGGTTC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GACAGGGAAGAGTA-1,B,B cell,B
+GACAGGGAATGCCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACAGTACGAGCTT-1,CD16 Mono,macrophage,CD14 Mono
+GACAGTACTTCGGA-1,CD16 Mono,macrophage,CD14 Mono
+GACAGTTGAGTAGA-1,B,B cell,B
+GACATTCTCCACCT-1,DC,dendritic cell,DC
+GACCAAACGACTAC-1,CD14 Mono,monocyte,CD14 Mono
+GACCAAACGTATCG-1,CD14 Mono,monocyte,CD14 Mono
+GACCATGACTCTCG-1,CD14 Mono,monocyte,CD14 Mono
+GACCCTACTAAAGG-1,B,B cell,B
+GACCTAGACCTCAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACCTAGACGAGAG-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACCTCACAAGGTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACCTCACGTACGT-1,CD14 Mono,monocyte,CD14 Mono
+GACCTCTGCATCAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACGAACTCCCACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GACGATTGCCAATG-1,B,B cell,B
+GACGCCGACCTTCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACGCTCTCTCTCG-1,Platelet,platelet,Platelet
+GACGGCACACGGGA-1,NK,innate lymphoid cell,NK
+GACGGCACGAGATA-1,CD14 Mono,monocyte,CD14 Mono
+GACGTAACCTATGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACGTAACCTGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACGTAACTATGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACGTATGTTGACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GACGTATGTTTGCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACGTCCTACGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GACGTCCTCTCAAG-1,CD14 Mono,classical monocyte,CD14 Mono
+GACGTCCTGATAAG-1,B,B cell,B
+GACTACGATGGTCA-1,B,B cell,B
+GACTCCTGCTCGCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GACTCCTGGGTTAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GACTCCTGTTATCC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GACTCCTGTTGGTG-1,CD14 Mono,monocyte,CD14 Mono
+GACTGAACAACCGT-1,B,B cell,B
+GACTGAACCAATCG-1,CD14 Mono,monocyte,CD14 Mono
+GACTGATGTGATGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GACTTTACATGCCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GACTTTACGACAGG-1,B,B cell,B
+GAGAAATGTTCTCA-1,B,B cell,B
+GAGATAGAAAAAGC-1,CD14 Mono,monocyte,CD14 Mono
+GAGATCACGACAAA-1,CD16 Mono,macrophage,CD14 Mono
+GAGATGCTCTGGAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGATGCTGAATGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGCAGGATTCCCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGCATACTTTGCT-1,CD16 Mono,macrophage,CD14 Mono
+GAGCGCACGCGTAT-1,CD14 Mono,macrophage,CD14 Mono
+GAGCGCACGGTGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGCGCTGAAGATG-1,NK,innate lymphoid cell,NK
+GAGCGCTGTCTTAC-1,CD14 Mono,monocyte,CD14 Mono
+GAGCGGCTGGGAGT-1,B,B cell,B
+GAGGACGACTCAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGGATCTGAAAGT-1,B,B cell,B
+GAGGCAGACTTGCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGGGAACACCAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGGAACGAGGGT-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGGATGGGAAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGGCCTTCACCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGGTGAAGAGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGTACTACGGTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGGTACTACTCAG-1,CD14 Mono,macrophage,CD14 Mono
+GAGGTACTGACACT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGGTACTGGGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGGTACTTAGCGT-1,CD14 Mono,monocyte,CD14 Mono
+GAGGTGGAGTACGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGGTGGATCCTCG-1,NK,innate lymphoid cell,NK
+GAGGTTACTCGTTT-1,CD14 Mono,monocyte,CD14 Mono
+GAGGTTTGTAAGCC-1,CD14 Mono,macrophage,CD14 Mono
+GAGTCAACCATTCT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GAGTCAACGGGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGTCTGATCGTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGTCTGATTTGGG-1,B,B cell,B
+GAGTGACTCAGCTA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GAGTGACTCGGTAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGTGACTCTTGCC-1,B,B cell,B
+GAGTGACTGACTAC-1,B,B cell,B
+GAGTGACTGTCTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAGTGGGAGTCTTT-1,B,B cell,B
+GAGTGGGATGCCCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGTGGGATGCTGA-1,B,B cell,B
+GAGTGTTGCTGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GAGTGTTGTGGTCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GAGTTGTGCATGGT-1,CD14 Mono,macrophage,CD14 Mono
+GAGTTGTGCTGAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GAGTTGTGGCGAGA-1,CD14 Mono,monocyte,CD14 Mono
+GAGTTGTGGTAGCT-1,Platelet,platelet,Platelet
+GAGTTGTGTATGCG-1,CD16 Mono,macrophage,CD14 Mono
+GATAAGGAGAAACA-1,CD14 Mono,macrophage,CD14 Mono
+GATAAGGATTCACT-1,CD14 Mono,monocyte,CD14 Mono
+GATACTCTATCGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATACTCTTACTTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATACTCTTGACTG-1,CD14 Mono,classical monocyte,CD14 Mono
+GATAGAGAAGGGTG-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATAGAGACTGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATAGAGATCACGA-1,DC,dendritic cell,DC
+GATAGCACCCATAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATAGCACGAAGGC-1,CD14 Mono,macrophage,CD14 Mono
+GATAGCACTTGTCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATATAACAAGGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATATAACACGCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATATATGCTGGAT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATATATGTCCGTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATATATGTGGAGG-1,CD14 Mono,macrophage,CD14 Mono
+GATATCCTAGAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATATCCTCCCGTT-1,CD14 Mono,macrophage,CD14 Mono
+GATATTGACAGGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATATTGACGAGTT-1,CD16 Mono,macrophage,CD14 Mono
+GATATTGAGCCAAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GATCCCTGACCTTT-1,NK,innate lymphoid cell,NK
+GATCCCTGTGTAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATCCGCTGGTCAT-1,CD14 Mono,monocyte,CD14 Mono
+GATCGAACCGAGAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GATCGATGACTAGC-1,B,B cell,B
+GATCGATGGTAAAG-1,B,B cell,B
+GATCGATGTAAGGA-1,CD14 Mono,monocyte,CD14 Mono
+GATCGTGACACTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATCGTGATTCACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATCTACTGGTGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATCTACTTTGCAG-1,B,B cell,B
+GATCTTACACCCAA-1,CD16 Mono,macrophage,CD14 Mono
+GATCTTACCCTACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATCTTACGAATAG-1,CD14 Mono,macrophage,CD14 Mono
+GATCTTACGAGATA-1,CD14 Mono,monocyte,CD14 Mono
+GATGCAACTCCAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATGCCCTACGTAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GATGCCCTCTCATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATGCCCTGGCAAG-1,CD14 Mono,monocyte,CD14 Mono
+GATGCCCTTTTGCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATTACCTTGTTCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATTCGGAACGACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GATTCGGACAGGAG-1,CD14 Mono,monocyte,CD14 Mono
+GATTCGGAGAAGGC-1,CD16 Mono,macrophage,CD14 Mono
+GATTCTTGATTCGG-1,CD14 Mono,monocyte,CD14 Mono
+GATTCTTGCCGATA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GATTCTTGCGAGTT-1,B,B cell,B
+GATTGGACCCGTTC-1,B,B cell,B
+GATTGGACGGTGTT-1,B,B cell,B
+GATTGGACTTTCGT-1,B,B cell,B
+GATTGGTGTGTCAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATTTAGACACTCC-1,CD16 Mono,macrophage,CD14 Mono
+GATTTAGACTAAGC-1,B,B cell,B
+GATTTAGATTCGTT-1,CD14 Mono,macrophage,CD14 Mono
+GATTTGCTAACGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GATTTGCTAACGGG-1,CD14 Mono,monocyte,CD14 Mono
+GCAACCCTCCTCGT-1,CD14 Mono,classical monocyte,CD14 Mono
+GCAACTGATTGCGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCAAGACTACTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAAGACTAGGTCT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCAAGACTCCCTTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCAATCGACTGCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCAATCGAGACGTT-1,CD16 Mono,macrophage,CD14 Mono
+GCAATCGATCCTTA-1,CD14 Mono,monocyte,CD14 Mono
+GCAATTCTCGTGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAATTCTTCTCCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCACAAACAATGCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCACAAACGGTACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCACAATGGTGCAT-1,DC,monocyte,CD14 Mono
+GCACACCTGTGCTA-1,NK,innate lymphoid cell,NK
+GCACCACTCATGAC-1,CD14 Mono,monocyte,CD14 Mono
+GCACCACTGTTTGG-1,CD14 Mono,macrophage,CD14 Mono
+GCACCACTTCCTTA-1,NK,innate lymphoid cell,NK
+GCACCACTTTCGGA-1,CD14 Mono,monocyte,CD14 Mono
+GCACCTACGCGATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCACCTTGGCTGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCACCTTGGGGAGT-1,CD16 Mono,classical monocyte,CD14 Mono
+GCACGGACCAGCTA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCACGGTGACCTCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCACGGTGCTATGG-1,CD14 Mono,monocyte,CD14 Mono
+GCACTAGAACGGGA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCACTAGAAGATGA-1,B,follicular B cell,B
+GCACTAGACCTTTA-1,CD16 Mono,macrophage,CD14 Mono
+GCACTAGACGTAAC-1,B,B cell,B
+GCACTAGAGTCGTA-1,NK,innate lymphoid cell,NK
+GCACTAGATGCAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCACTGCTGAGGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCAGATACAGCGTT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+GCAGATACGACGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAGATACGCAGAG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCAGCCGACAGTCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCAGCGTGCACTCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCAGCTCTCAATCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAGCTCTGTTTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAGGGCTAAGAAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCAGGGCTAAGGGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCAGGGCTATCGAC-1,NK,innate lymphoid cell,NK
+GCAGGGCTTGGGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCAGTCCTAACTGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCAGTCCTCTCTTA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCATCAGATGCGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCATGTGACAAGCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCATTGGAGAAGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCAAAACGAGGCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCAAATGATCGAC-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCAACCTACGGTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCCAACCTCGCCTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCACGGAGGCGAA-1,CD14 Mono,monocyte,CD14 Mono
+GCCACGGATACTGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCACTACCTACTT-1,B,follicular B cell,B
+GCCACTACGTCTTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCCAACTACCGAT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCCAACTATGGTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCCATACAGCGTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCGACGAACTCTT-1,CD14 Mono,monocyte,CD14 Mono
+GCCGAGTGCGTTGA-1,CD8 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCCGGAACGAACTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCGGAACGTTCTT-1,NK,innate lymphoid cell,NK
+GCCGGAACTGCACA-1,NK,innate lymphoid cell,NK
+GCCGGAACTTACTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCGTACTACCTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCGTACTGGCAAG-1,CD14 Mono,macrophage,CD14 Mono
+GCCTACACAGTTCG-1,NK,innate lymphoid cell,NK
+GCCTACACCACTGA-1,CD16 Mono,macrophage,CD14 Mono
+GCCTACACCTTGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCTAGCTACGGAG-1,B,B cell,B
+GCCTAGCTCTATTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCCTAGCTTCTCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCCTAGCTTCTCTA-1,CD16 Mono,macrophage,CD14 Mono
+GCCTCAACCATGGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCTCAACTCTTTG-1,Other,lymphocyte,Other
+GCCTCATGTCTTAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCCTGACTCTCAAG-1,CD14 Mono,monocyte,CD14 Mono
+GCGAAGGAACTCTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCGAAGGAGAGCTT-1,Other,lymphocyte,Other
+GCGAAGGATGCCAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCGAGAGAGGGACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGAGCACTGTCGA-1,B,B cell,B
+GCGAGCACTTGACG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCGAGCACTTGCTT-1,CD14 Mono,monocyte,CD14 Mono
+GCGATATGGTACGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCGATATGGTGTTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCGCACGAAGTCGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCGCACGACTTTAC-1,CD14 Mono,monocyte,CD14 Mono
+GCGCATCTAGGTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGCATCTGGTTAC-1,Platelet,erythrocyte,Other
+GCGCATCTTCGATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCGCATCTTGCTCC-1,NK,innate lymphoid cell,NK
+GCGCATCTTTCTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGCGAACGTTCTT-1,B,B cell,B
+GCGCGATGAACGGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCGCGATGGTGCAT-1,NK,innate lymphoid cell,NK
+GCGGAGCTCCTGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGGCAACCCGATA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGGCAACGGAGGT-1,B,B cell,B
+GCGGCAACTGTCGA-1,CD14 Mono,macrophage,CD14 Mono
+GCGTAAACACGGTT-1,DC,monocyte,CD14 Mono
+GCGTAATGCACCAA-1,CD16 Mono,macrophage,CD14 Mono
+GCGTATGAACACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCGTATGATGAGAA-1,CD14 Mono,monocyte,CD14 Mono
+GCTACAGAAAGGTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTACAGAATCTTC-1,B,B cell,B
+GCTACAGATCTTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTACCTGAGAAGT-1,CD14 Mono,monocyte,CD14 Mono
+GCTACCTGATCACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTACGCTAGAATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTACGCTAGCTAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GCTACGCTCCCTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTAGAACAGAGGC-1,B,B cell,B
+GCTAGAACGGATCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCTAGAACTCCCGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCTAGATGAGCTCA-1,CD14 Mono,monocyte,CD14 Mono
+GCTAGATGGCGATT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTATACTAAGGCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTATACTAGCGTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTATACTCTCTTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTATACTGGACGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTCAAGAACCATG-1,CD16 Mono,macrophage,CD14 Mono
+GCTCAAGAAGTCAC-1,CD16 Mono,macrophage,CD14 Mono
+GCTCAGCTGTCTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GCTCCATGAGAAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTCCATGCCGAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTCGACTCTAGTG-1,CD14 Mono,monocyte,CD14 Mono
+GCTGATGAGGTATC-1,CD14 Mono,macrophage,CD14 Mono
+GCTTAACTACAGTC-1,CD14 Mono,macrophage,CD14 Mono
+GCTTAACTACTGGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GCTTAACTGCTGAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GCTTAACTTAGACC-1,CD14 Mono,monocyte,CD14 Mono
+GCTTAACTTCAGTG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GGAACACTCACTTT-1,CD14 Mono,classical monocyte,CD14 Mono
+GGAACACTTCAGAC-1,Platelet,platelet,Platelet
+GGAACTACTACTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAACTTGAAGGTA-1,CD14 Mono,macrophage,CD14 Mono
+GGAACTTGAGAATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGAACTTGCTCCAC-1,CD14 Mono,monocyte,CD14 Mono
+GGAACTTGGGTAGG-1,B,B cell,B
+GGAAGGACATCGGT-1,CD14 Mono,monocyte,CD14 Mono
+GGAAGGACCACTAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGAAGGACGAGGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAAGGACGCGAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGAAGGTGGCGAGA-1,NK,innate lymphoid cell,NK
+GGAATCTGAAGGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAATCTGAGGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAATCTGCTTAGG-1,B,B cell,B
+GGAATCTGCTTGTT-1,CD14 Mono,monocyte,CD14 Mono
+GGAATCTGGGAGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAATGCTTTCTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGACAGGAAAGGGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGACAGGAGTGCTA-1,B,B cell,B
+GGACAGGATCTCGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGACCCGAAGCTAC-1,CD14 Mono,classical monocyte,CD14 Mono
+GGACCGTGCTTACT-1,CD14 Mono,monocyte,CD14 Mono
+GGACCGTGGGAACG-1,DC,dendritic cell,DC
+GGACCGTGTAACGC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GGACCTCTGTAAGA-1,CD14 Mono,classical monocyte,CD14 Mono
+GGACCTCTTTTCTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGACGAGAGTGTCA-1,CD14 Mono,macrophage,CD14 Mono
+GGACGCTGACGCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGACGCTGCTAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGACGCTGTCCTCG-1,NK,innate lymphoid cell,NK
+GGAGAGACGTGAGG-1,B,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAGCAGATTCAGG-1,B,B cell,B
+GGAGCCACCTTCTA-1,B,B cell,B
+GGAGCGCTACGCAT-1,CD14 Mono,monocyte,CD14 Mono
+GGAGCGCTCCGAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAGGATGCCACCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGAGGATGGTTGAC-1,CD14 Mono,monocyte,CD14 Mono
+GGAGGATGTCAGTG-1,CD14 Mono,monocyte,CD14 Mono
+GGAGGCCTCGTTGA-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGAGGCCTTTCTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGAGGTGATACGCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGAGGTGATCGCTC-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGATACTGCAGCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGATACTGTCTAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGATAGCTCGTCTC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GGATAGCTCTGAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGATGTACCAAAGA-1,B,B cell,B
+GGATGTACGCGAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGATGTACGTCTTT-1,CD14 Mono,macrophage,CD14 Mono
+GGATGTACGTGTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGATTTCTAGGTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGATTTCTTTGTCT-1,CD14 Mono,monocyte,CD14 Mono
+GGCAAGGAAAAAGC-1,NK,innate lymphoid cell,NK
+GGCAAGGAAGAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCAAGGACTTGGA-1,CD14 Mono,monocyte,CD14 Mono
+GGCAAGGAGGACTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCAATACGCTAAC-1,B,B cell,B
+GGCAATACGGCATT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCAATACGTTTCT-1,B,B cell,B
+GGCACGTGGCTTAG-1,CD16 Mono,macrophage,CD14 Mono
+GGCACGTGTGAGAA-1,Other,B cell,B
+GGCACTCTTTTGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCATATGCTTATC-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCATATGGGGAGT-1,Platelet,platelet,Platelet
+GGCATATGTGTGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCCACGACAGAGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGCCAGACTGGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCCCAGAAAGTAG-1,CD14 Mono,monocyte,CD14 Mono
+GGCCGAACAACGAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCCGAACGCAGAG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GGCCGAACGTAGGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGCCGAACTCTAGG-1,NK,innate lymphoid cell,NK
+GGCCGATGCAGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCCGATGCCGAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCCGATGTACTCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCGACACTGCCCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCGACTGCGTAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCGCATGCCTAAG-1,CD16 Mono,macrophage,CD14 Mono
+GGCGCATGCTCCAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGCGCATGTGGAAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCGGACTAGAGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCGGACTAGGAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCGGACTCTGACA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGCGGACTCTTGGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCGGACTTACTGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCGGACTTGAACC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGCTAAACACCTGA-1,NK,innate lymphoid cell,NK
+GGCTAAACTCTTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCTAATGAGCACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGCTAATGGTCTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGCTCACTACTCAG-1,CD14 Mono,monocyte,CD14 Mono
+GGGAACGAAGCTCA-1,CD16 Mono,macrophage,CD14 Mono
+GGGAACGACACAAC-1,B,B cell,B
+GGGAACGAGTGTCA-1,CD14 Mono,monocyte,CD14 Mono
+GGGAAGTGTTGAGC-1,CD14 Mono,monocyte,CD14 Mono
+GGGACCACACGTTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGACCACAGAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGGACCACGAATAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGGACCACGTCATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGACCACTCAAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGACCACTCGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGGACCACTGCATG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGGACCTGACCCTC-1,CD14 Mono,monocyte,CD14 Mono
+GGGACCTGCTTGCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGGACCTGTGGAGG-1,B,B cell,B
+GGGATGGACGACAT-1,B,B cell,B
+GGGATGGATACTTC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GGGATGGATGGTTG-1,CD14 Mono,monocyte,CD14 Mono
+GGGATTACGTCTAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGGCAAGATGCATG-1,CD14 Mono,macrophage,CD14 Mono
+GGGCACACGGTGAG-1,CD16 Mono,non-classical monocyte,CD16 Mono
+GGGCACACGTTGCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGCAGCTTGGGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGCAGCTTTTCTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGGCCAACCTTGGA-1,DC,dendritic cell,DC
+GGGCCAACGCGTTA-1,B,B cell,B
+GGGCCAACTACGCA-1,CD14 Mono,monocyte,CD14 Mono
+GGGCCAACTCCAAG-1,B,B cell,B
+GGGCCATGATGGTC-1,CD8 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+GGGCCATGTTGACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGGTAACTCAGCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGGTAACTCTAGTG-1,B,B cell,B
+GGGTAACTCTGGAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGGTTAACGTGCAT-1,NK,innate lymphoid cell,NK
+GGTAAAGAGCTAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTACAACTGCAAC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGTACATGAAAGCA-1,B,B cell,B
+GGTACATGAGCTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTACATGCGGTAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGTACATGGTTACG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTACATGTGGGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGTACTGAACTCTT-1,CD14 Mono,monocyte,CD14 Mono
+GGTAGTACACCACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTAGTACACTAGC-1,CD14 Mono,monocyte,CD14 Mono
+GGTAGTACCCTGTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTAGTACGCCATA-1,CD14 Mono,macrophage,CD14 Mono
+GGTAGTACTGTCTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTATCGAGACAAA-1,CD14 Mono,monocyte,CD14 Mono
+GGTATCGATGAACC-1,B,B cell,B
+GGTCAAACCAAAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGTCTAGAGAAACA-1,CD14 Mono,macrophage,CD14 Mono
+GGTCTAGATAGCGT-1,CD14 Mono,monocyte,CD14 Mono
+GGTGATACCGACTA-1,B,follicular B cell,B
+GGTGATACGACTAC-1,CD14 Mono,monocyte,CD14 Mono
+GGTGATACTGTTTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GGTGGAGAAACGGG-1,NK,innate lymphoid cell,NK
+GGTGGAGAAGTAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GGTGGAGACAGATC-1,NK,innate lymphoid cell,NK
+GGTGGAGATCGATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GGTGGAGATCTCTA-1,CD14 Mono,macrophage,CD14 Mono
+GGTGGAGATTACTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GGTTTACTACGCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTAACGTGACCTCC-1,CD14 Mono,monocyte,CD14 Mono
+GTAACGTGATCGGT-1,B,B cell,B
+GTAACGTGCAGCTA-1,B,B cell,B
+GTAACGTGGTTGAC-1,B,B cell,B
+GTAAGCACAACGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTAAGCACTCATTC-1,B,B cell,B
+GTAAGCTGGTACCA-1,CD14 Mono,classical monocyte,CD14 Mono
+GTAATAACCTTCTA-1,CD14 Mono,monocyte,CD14 Mono
+GTAATAACGTTGTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTACCCTGACAGTC-1,CD16 Mono,macrophage,CD14 Mono
+GTACCCTGGAGCTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTACCCTGTCCTTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTACCCTGTGAACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTACGTGAACGTTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTACTTTGTCGACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTAGACTGAGATGA-1,CD14 Mono,monocyte,CD14 Mono
+GTAGACTGTATTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTAGCAACAGTCGT-1,CD14 Mono,macrophage,CD14 Mono
+GTAGCAACCATTTC-1,B,B cell,B
+GTAGCAACGGTAGG-1,CD14 Mono,macrophage,CD14 Mono
+GTAGCATGCACTCC-1,B,follicular B cell,B
+GTAGCATGTAAGCC-1,CD14 Mono,macrophage,CD14 Mono
+GTAGCCCTGACGTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTAGCTGAAGCTAC-1,CD16 Mono,macrophage,CD14 Mono
+GTAGCTGAATTCGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTAGGTACACGGGA-1,CD14 Mono,monocyte,CD14 Mono
+GTAGTGACCTCATT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTAGTGTGAGCGGA-1,NK,natural killer cell,NK
+GTAGTGTGAGGCGA-1,CD14 Mono,monocyte,CD14 Mono
+GTAGTGTGTGGTTG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTATCACTGGTAGG-1,CD14 Mono,monocyte,CD14 Mono
+GTATCTACAGAAGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTATCTACGACGAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTATCTACGTTACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTATTAGAAACAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTATTAGAGGTCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTATTCACACAGCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTATTCACGGGTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCAACGACACTGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTCAACGAGTGTAC-1,CD14 Mono,monocyte,CD14 Mono
+GTCAACGATCAGGT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+GTCAATCTACACCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCAATCTGTAGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCAATCTTGTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTCACCTGCCTCCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTCACCTGTCCCGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCATACTAATCGC-1,B,B cell,B
+GTCATACTGCGATT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCATACTTCGCCT-1,Platelet,platelet,Platelet
+GTCATACTTTACCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCATACTTTGACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTCCAAGAAAAACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTCCACTGACCTCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCCACTGGGTACT-1,CD16 Mono,macrophage,CD14 Mono
+GTCCAGCTACGGGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTCCCATGTGGTGT-1,CD14 Mono,classical monocyte,CD14 Mono
+GTCGAATGAAGGCG-1,CD14 Mono,monocyte,CD14 Mono
+GTCGACCTGAATGA-1,NK,innate lymphoid cell,NK
+GTCGACCTGTTCAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTCGCACTTGAGAA-1,B,B cell,B
+GTCTAACTGGTCTA-1,CD16 Mono,macrophage,CD14 Mono
+GTCTAGGAGCTTCC-1,CD14 Mono,monocyte,CD14 Mono
+GTGAACACACTCTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTGAACACAGATCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGAACACTCAGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGACCCTTAAGCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGATGACAAGTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGATGACCTGAGT-1,B,B cell,B
+GTGATGACGGTTTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGATTCTCATTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGATTCTCTCTCG-1,CD14 Mono,macrophage,CD14 Mono
+GTGATTCTGGTTCA-1,NK,innate lymphoid cell,NK
+GTGATTCTGTCGAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTGATTCTTAGCGT-1,B,B cell,B
+GTGCCACTCAGGAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGGATTGCACTAG-1,CD16 Mono,non-classical monocyte,CD16 Mono
+GTGGATTGCGGAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGGATTGTAACGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGTACGATCAGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGTAGTGGGTACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTGTATCTAGCCTA-1,B,B cell,B
+GTGTATCTAGTAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGTATCTGTTACG-1,B,B cell,B
+GTGTCAGAAGCGTT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTGTCAGAATGCTG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+GTTAAAACCGAGAG-1,NK,innate lymphoid cell,NK
+GTTAAAACTTCGCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTAAATGCTCGAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTAAATGTCGACA-1,B,B cell,B
+GTTAACCTAGCTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTTAACCTTGCTTT-1,DC,dendritic cell,DC
+GTTAGGTGCACTCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTAGGTGCCAGTA-1,CD14 Mono,monocyte,CD14 Mono
+GTTAGGTGCCCAAA-1,CD16 Mono,macrophage,CD14 Mono
+GTTAGGTGGAACTC-1,B,B cell,B
+GTTAGTCTAAGAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTATAGAGGACAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTATGCTTTCATC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+GTTCAACTGGGACA-1,NK,innate lymphoid cell,NK
+GTTCAACTTATGCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTGACGAGCCCTT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTGACGATATCGG-1,NK,innate lymphoid cell,NK
+GTTGAGTGGTCTTT-1,CD14 Mono,monocyte,CD14 Mono
+GTTGAGTGTGCTTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTTGATCTGGGACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+GTTGATCTTTTCAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTGGATGTTTACC-1,CD16 Mono,macrophage,CD14 Mono
+GTTGTACTATTCCT-1,CD14 Mono,monocyte,CD14 Mono
+GTTGTACTTTTGGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+GTTTAAGACCATGA-1,CD14 Mono,monocyte,CD14 Mono
+GTTTAAGACTGTCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAAACAACCAACCA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TAAACAACGAATCC-1,B,B cell,B
+TAAAGACTCAGGAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAAATCGATGAGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAACAATGTGCCCT-1,B,B cell,B
+TAACACCTTCGCTC-1,CD14 Mono,monocyte,CD14 Mono
+TAACACCTTCGTAG-1,CD14 Mono,classical monocyte,CD14 Mono
+TAACACCTTGTTTC-1,Platelet,platelet,Platelet
+TAACATGACACTAG-1,B,B cell,B
+TAACCGGACTTACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAACGTCTCAACCA-1,CD14 Mono,monocyte,CD14 Mono
+TAACGTCTCATTGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAACTAGAATTTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAACTAGACTTAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAACTAGATCTGGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAACTCACGAGGAC-1,CD14 Mono,macrophage,CD14 Mono
+TAACTCACGTACAC-1,B,follicular B cell,B
+TAACTCACGTATCG-1,CD14 Mono,monocyte,CD14 Mono
+TAACTCACTCTACT-1,NK,innate lymphoid cell,NK
+TAAGAACTGTGTCA-1,CD14 Mono,macrophage,CD14 Mono
+TAAGAGGACTAAGC-1,B,B cell,B
+TAAGAGGACTTGTT-1,NK,innate lymphoid cell,NK
+TAAGATACCCACAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAAGATACGGTTCA-1,CD14 Mono,monocyte,CD14 Mono
+TAAGATTGCGTAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAAGATTGTTGCTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAAGCGTGAGGTTC-1,CD14 Mono,classical monocyte,CD14 Mono
+TAAGCGTGGACAAA-1,CD16 Mono,macrophage,CD14 Mono
+TAAGCGTGGGAAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAAGCGTGTGCTCC-1,CD16 Mono,macrophage,CD14 Mono
+TAAGGCTGCCATGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAAGGCTGCTGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAAGGCTGTCTCGC-1,CD14 Mono,monocyte,CD14 Mono
+TAAGGGCTGCTGTA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TAAGGGCTTTACTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TAAGTAACCGAGAG-1,B,B cell,B
+TAAGTAACCTCCAC-1,B,B cell,B
+TAAGTAACCTGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAAGTAACTTGTCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAATGATGAGCGGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAATGCCTCATGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAATGCCTCGTCTC-1,NK,lymphocyte,Other
+TAATGTGAAGATGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAATGTGACTGCAA-1,CD14 Mono,monocyte,CD14 Mono
+TAATGTGATTACTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACAAATGGGTACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACAATGAAAACAG-1,CD14 Mono,monocyte,CD14 Mono
+TACAATGACTTAGG-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACAATGATGCTAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACACACTCACACA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TACACACTCTTACT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACATAGAACGCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACATCACACGGGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TACATCACCTGTTT-1,CD16 Mono,macrophage,CD14 Mono
+TACATCACGCTAAC-1,B,B cell,B
+TACATCACTGAACC-1,CD16 Mono,macrophage,CD14 Mono
+TACCATTGAGGTTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACCATTGCGGGAA-1,CD14 Mono,monocyte,CD14 Mono
+TACCATTGGGGATG-1,CD14 Mono,monocyte,CD14 Mono
+TACCATTGTGAGGG-1,CD14 Mono,macrophage,CD14 Mono
+TACCGGCTGTTGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TACGAGTGATCTCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACGAGTGATGCTG-1,CD16 Mono,macrophage,CD14 Mono
+TACGAGTGCGGAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACGAGTGGTTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACGATCTAGTGTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TACGATCTCACTGA-1,CD16 Mono,macrophage,CD14 Mono
+TACGATCTTACGAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACGCAGACGTCTC-1,B,B cell,B
+TACGCAGAGAATCC-1,NK,innate lymphoid cell,NK
+TACGCCACATTCCT-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TACGCCACTCCCAC-1,CD16 Mono,macrophage,CD14 Mono
+TACGCCACTCCGAA-1,B,B cell,B
+TACGCGCTCTTCTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACGGAACGCGTTA-1,B,B cell,B
+TACGGCCTGGGACA-1,NK,innate lymphoid cell,NK
+TACGGCCTGTCCTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TACGTACTACGGAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACGTACTCAGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACGTACTCCCGTT-1,B,B cell,B
+TACGTTACAGAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACGTTACCAAGCT-1,CD14 Mono,macrophage,CD14 Mono
+TACTAAGAAAGGTA-1,B,B cell,B
+TACTAAGAATCACG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TACTAAGATGATGC-1,CD14 Mono,monocyte,CD14 Mono
+TACTAAGATTGCGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTACACGAGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTACACTTACCT-1,CD4 T,B cell,B
+TACTACTGAACCTG-1,CD14 Mono,monocyte,CD14 Mono
+TACTACTGATGTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACTACTGATTCTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TACTACTGTATGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTCAACGGTCTA-1,CD14 Mono,monocyte,CD14 Mono
+TACTCAACTGCTAG-1,B,B cell,B
+TACTCCCTCAGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTCTGAATCGAC-1,NK,innate lymphoid cell,NK
+TACTCTGACGAGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTCTGATTGACG-1,B,B cell,B
+TACTGGGATCGATG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TACTGTTGAAAGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TACTGTTGAGGCGA-1,NK,innate lymphoid cell,NK
+TACTGTTGCTGAAC-1,B,plasma cell,B
+TACTTGACTCCTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TACTTGACTGGTGT-1,B,B cell,B
+TACTTTCTTTTGGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGAAACTAATCGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAGAAACTGCTTCC-1,CD14 Mono,monocyte,CD14 Mono
+TAGAAACTGGGATG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGAATTGCGACAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGAATTGTATCGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGACGTGCTTGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGACGTGTCGCTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGAGCACCTTACT-1,B,B cell,B
+TAGATTGACTTGTT-1,B,B cell,B
+TAGATTGAGGCATT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCATCTCAGCTA-1,NK,innate lymphoid cell,NK
+TAGCATCTCCCTCA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCATCTGCTGTA-1,CD16 Mono,macrophage,CD14 Mono
+TAGCATCTGGGACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCATCTTGTCGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCCCACAAAAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGCCCACAGCCAT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCCCACAGCTAC-1,NK,innate lymphoid cell,NK
+TAGCCCACCCACAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAGCCCTGCGGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCCGCTTACGAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TAGCCGCTTACTTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGCCGCTTTCCAT-1,CD14 Mono,monocyte,CD14 Mono
+TAGCTACTGAATAG-1,B,B cell,B
+TAGCTACTGTAGCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGCTACTTTTGCT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGGACTGTGCTGA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TAGGAGCTAAGGCG-1,B,B cell,B
+TAGGAGCTGAGGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAGGAGCTTGCATG-1,B,B cell,B
+TAGGCAACCGTCTC-1,B,B cell,B
+TAGGCATGCTCTCG-1,DC,follicular B cell,B
+TAGGCATGGCGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGGCTGATGCCTC-1,CD14 Mono,monocyte,CD14 Mono
+TAGGGACTGAACTC-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGGTCGACACTGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGGTCGAGGATCT-1,B,B cell,B
+TAGGTGACACACTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGGTGACACGTTG-1,B,B cell,B
+TAGGTGTGTTCTGT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGGTTCTGAAGGC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TAGGTTCTTCTTAC-1,CD16 Mono,macrophage,CD14 Mono
+TAGGTTCTTGCTGA-1,CD14 Mono,monocyte,CD14 Mono
+TAGTAAACCTCGCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAGTAAACGTCACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGTAATGAGATCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TAGTACCTAAGAAC-1,CD14 Mono,monocyte,CD14 Mono
+TAGTATGATCTTAC-1,B,B cell,B
+TAGTATGATTCTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TAGTCTTGGCTGTA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TAGTCTTGGGACTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGTCTTGTGGAAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TAGTGGTGAAGTGA-1,NK,innate lymphoid cell,NK
+TAGTTAGAACCACA-1,NK,innate lymphoid cell,NK
+TAGTTAGATGAACC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATAAGACAACAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATAAGACAGCTCA-1,CD16 Mono,macrophage,CD14 Mono
+TATAAGTGACACCA-1,CD16 Mono,macrophage,CD14 Mono
+TATAAGTGTATCGG-1,CD14 Mono,macrophage,CD14 Mono
+TATAAGTGTGGTGT-1,CD16 Mono,macrophage,CD14 Mono
+TATACAGAACCCTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATACAGAAGAACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATACAGATCCAGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TATACCACCTGATG-1,B,B cell,B
+TATACGCTACCAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATAGATGGACGGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TATAGATGTTCCGC-1,CD16 Mono,macrophage,CD14 Mono
+TATCACTGACTGTG-1,CD14 Mono,macrophage,CD14 Mono
+TATCCAACCAGCTA-1,CD14 Mono,monocyte,CD14 Mono
+TATCCAACTCTCTA-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+TATCGACTACTAGC-1,NK,innate lymphoid cell,NK
+TATCGACTCGATAC-1,CD16 Mono,macrophage,CD14 Mono
+TATCGTACAGATGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATCGTACATTCCT-1,CD14 Mono,monocyte,CD14 Mono
+TATCTCGAGAGATA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TATCTGACAGGTTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATCTGACTGTTTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATCTTCTAAACAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATGAATGGAGGAC-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATGAATGTTTGCT-1,CD16 Mono,macrophage,CD14 Mono
+TATGCGGATAACCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATGGGTGCATCAG-1,NK,innate lymphoid cell,NK
+TATGGGTGCTAGCA-1,B,B cell,B
+TATGGTCTCTACCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATGTCACGGAACG-1,B,B cell,B
+TATGTCACTAACCG-1,CD14 Mono,monocyte,CD14 Mono
+TATGTCACTTCTCA-1,B,B cell,B
+TATGTGCTCCGATA-1,CD14 Mono,monocyte,CD14 Mono
+TATGTGCTGGATTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TATTGCTGAAGAAC-1,CD14 Mono,monocyte,CD14 Mono
+TATTGCTGCCGTTC-1,B,B cell,B
+TATTGCTGTCTGGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATTGCTGTGCACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATTTCCTATTGGC-1,CD14 Mono,monocyte,CD14 Mono
+TATTTCCTGGAGGT-1,NK,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TATTTCCTGGTGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCAACACTGTTTGG-1,NK,innate lymphoid cell,NK
+TCAAGGACAGCGTT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCAAGGACATTCTC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCAAGGACGGTGTT-1,CD14 Mono,monocyte,CD14 Mono
+TCAATCACACTCTT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCAATCACAGTCGT-1,CD16 Mono,macrophage,CD14 Mono
+TCACAACTATGTGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TCACAACTTTGCTT-1,CD14 Mono,monocyte,CD14 Mono
+TCACATACACTTTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCACATACAGGGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TCACCCGAGACGGA-1,CD14 Mono,monocyte,CD14 Mono
+TCACCGTGCTCGCT-1,CD16 Mono,macrophage,CD14 Mono
+TCACCTCTACGACT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCACCTCTTCCAAG-1,CD16 Mono,macrophage,CD14 Mono
+TCACGAGAGGAGGT-1,B,B cell,B
+TCACTATGGGGCAA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCACTATGGTTGTG-1,B,B cell,B
+TCAGACGACGCTAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCAGACGACGTTAG-1,NK,innate lymphoid cell,NK
+TCAGAGACTCCAGA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TCAGCAGACTCCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCAGCGCTCTAGTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCAGCGCTGGATCT-1,B,B cell,B
+TCAGCGCTGGTATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCAGGATGAAGTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCAGGATGCCTTTA-1,CD16 Mono,macrophage,CD14 Mono
+TCAGTGGAAGATCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCAGTTACCTACGA-1,CD14 Mono,monocyte,CD14 Mono
+TCAGTTACTAGAAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCATCAACCCGATA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCATCAACTGTTCT-1,CD14 Mono,macrophage,CD14 Mono
+TCATCATGCAGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCATCCCTTACTGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TCATTCGATACAGC-1,CD16 Mono,macrophage,CD14 Mono
+TCCACGTGGAAACA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCCACTCTACACTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCACTCTGAGCTT-1,CD14 Mono,macrophage,CD14 Mono
+TCCACTCTTACTTC-1,B,B cell,B
+TCCATAACAAAGTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TCCATAACCGTAGT-1,B,B cell,B
+TCCATAACGATGAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TCCATAACTACGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCATCCTCCCTAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCCCACGATCATTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCCATCTCAAAGA-1,CD14 Mono,classical monocyte,CD14 Mono
+TCCCGAACACAGTC-1,NK,innate lymphoid cell,NK
+TCCCGAACTTCGCC-1,CD16 Mono,macrophage,CD14 Mono
+TCCCGATGAGATCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCCGATGCCTGAA-1,CD14 Mono,macrophage,CD14 Mono
+TCCCGATGCTGTGA-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+TCCCTACTCAACTG-1,B,B cell,B
+TCCGAAGACAATCG-1,CD14 Mono,monocyte,CD14 Mono
+TCCGAAGACGTTAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCGGACTGAGGTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCGGACTGTACGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCCTAAACATCGAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCCTAAACCGAGAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCTAAACCGCATA-1,NK,natural killer cell,NK
+TCCTAATGGTTTGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCCTACCTGTCGTA-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCCTATGAAAAGCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGAATCTCTGGTA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGACCTGCCGATA-1,CD16 Mono,macrophage,CD14 Mono
+TCGACGCTTCTATC-1,CD14 Mono,monocyte,CD14 Mono
+TCGACGCTTTGACG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGAGAACGACAGG-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TCGAGAACGTTAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGAGCCTATCAGC-1,B,B cell,B
+TCGAGCCTGCGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGAGCCTTGTGAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGATACTATTCCT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGATACTTGCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGATTTGATGCCA-1,CD14 Mono,monocyte,CD14 Mono
+TCGATTTGCACTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGATTTGCAGCTA-1,NK,natural killer cell,NK
+TCGATTTGCCTACC-1,CD14 Mono,monocyte,CD14 Mono
+TCGATTTGTCGTGA-1,B,B cell,B
+TCGCACACCATCAG-1,CD14 Mono,macrophage,CD14 Mono
+TCGCAGCTAGATCC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCGCCATGAGACTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TCGCCATGTGGTCA-1,B,B cell,B
+TCGGACCTAACAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGGACCTATAAGG-1,B,B cell,B
+TCGGACCTGTACAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGGTAGAGTAGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCGGTAGATCCCAC-1,B,B cell,B
+TCGTAGGATCGACA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TCGTGAGAACTGTG-1,B,B cell,B
+TCGTTATGGACAAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCTAACACCAGTTG-1,NK,innate lymphoid cell,NK
+TCTAACACGAGCAG-1,DC,dendritic cell,DC
+TCTAACTGAACCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCTAAGCTAATGCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCTAAGCTTAGTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCTAAGCTTCTAGG-1,CD16 Mono,macrophage,CD14 Mono
+TCTAAGCTTGTTCT-1,CD14 Mono,macrophage,CD14 Mono
+TCTAAGCTTTCGCC-1,B,B cell,B
+TCTACAACGACTAC-1,CD14 Mono,classical monocyte,CD14 Mono
+TCTAGACTTAGAAG-1,CD14 Mono,macrophage,CD14 Mono
+TCTAGTTGCACCAA-1,CD16 Mono,macrophage,CD14 Mono
+TCTATGTGAAGAGT-1,CD14 Mono,classical monocyte,CD14 Mono
+TCTATGTGAGTCTG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TCTCAAACCTAAGC-1,B,B cell,B
+TCTCTAGAATTTCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCTGATACACGTGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCTGATACTCGCCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TCTTACGAACCTGA-1,CD14 Mono,macrophage,CD14 Mono
+TCTTCAGAGCTACA-1,CD14 Mono,monocyte,CD14 Mono
+TCTTGATGCGGAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGAAATTGGTGAGG-1,CD14 Mono,monocyte,CD14 Mono
+TGAACCGAAAACGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGAACCGACTACTT-1,CD16 Mono,macrophage,CD14 Mono
+TGAACCGATTCGGA-1,CD16 Mono,macrophage,CD14 Mono
+TGAAGCACTCACGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGAAGCTGAACGAA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGAAGCTGAGACTC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TGAAGCTGCATGGT-1,B,B cell,B
+TGAAGCTGCGTAAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGAATAACCACTTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGAATAACTCCCAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGACACGACCTTAT-1,B,B cell,B
+TGACCAGACAACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACCAGAGGATTC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGACCGCTAAAAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACCGCTCTGCAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGACGATGCAAAGA-1,CD14 Mono,monocyte,CD14 Mono
+TGACGCCTGTACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACGCCTTTACTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACTGGAAGAGAT-1,CD14 Mono,monocyte,CD14 Mono
+TGACTGGACCGTAA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACTGGACGCAAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACTGGAGGACAG-1,B,B cell,B
+TGACTGGATTCTCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACTTACACACCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGACTTACAGTCTG-1,CD14 Mono,monocyte,CD14 Mono
+TGACTTTGCGCATA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGACTTTGTTTGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGAGACACAAGGTA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGAGACACTCAAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGAGACACTGTGCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGAGCTGAATGCTG-1,CD16 Mono,macrophage,CD14 Mono
+TGAGCTGACTGGAT-1,CD14 Mono,macrophage,CD14 Mono
+TGAGCTGAGCGAGA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TGAGCTGATGCTAG-1,CD14 Mono,macrophage,CD14 Mono
+TGAGGACTCTCATT-1,CD14 Mono,monocyte,CD14 Mono
+TGAGGACTTCATTC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGAGGTACGAACCT-1,CD16 Mono,macrophage,CD14 Mono
+TGAGTCGAGTTACG-1,B,B cell,B
+TGAGTGACTGAGCT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGATAAACGAATCC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGATAAACTCCGTC-1,NK,innate lymphoid cell,NK
+TGATAAACTTTCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGATACCTCACTAG-1,CD14 Mono,monocyte,CD14 Mono
+TGATACCTGTTGGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGATACCTTATGCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGATACCTTGAAGA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGATATGAACCTTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGATCACTAGCATC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGATCACTCTCGCT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGATCACTTCTACT-1,B,B cell,B
+TGATCGGACTGACA-1,CD16 Mono,macrophage,CD14 Mono
+TGATCGGAGGAGCA-1,B,B cell,B
+TGATCGGATATGCG-1,CD14 Mono,macrophage,CD14 Mono
+TGATTAGACATTGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGATTAGATGACTG-1,B,B cell,B
+TGATTAGATGCTAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGATTCACTATGCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGATTCACTGTCAG-1,B,B cell,B
+TGATTCTGCCGAAT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGATTCTGCTCTTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGCAAGTGAGAACA-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGCAAGTGGGTAGG-1,CD14 Mono,monocyte,CD14 Mono
+TGCAATCTTCAGGT-1,DC,dendritic cell,DC
+TGCACAGACGACAT-1,NK,innate lymphoid cell,NK
+TGCCAAGAGCAGTT-1,CD16 Mono,macrophage,CD14 Mono
+TGCCAAGATCTCTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGCCACTGAACGTC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGCCACTGCGATAC-1,NK,innate lymphoid cell,NK
+TGCCAGCTTGGCAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGCCCAACAGCAAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGCCCAACCGCATA-1,CD16 Mono,macrophage,CD14 Mono
+TGCCGACTCTCCCA-1,B,B cell,B
+TGCGAAACAGTCAC-1,B,B cell,B
+TGCGAAACGTTGCA-1,B,B cell,B
+TGCGATGAACGGTT-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGCGATGACCTCGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGCGATGACTAGTG-1,B,B cell,B
+TGCGATGACTGCTC-1,B,B cell,B
+TGCGATGACTTGCC-1,B,B cell,B
+TGCGATGAGTGCTA-1,CD14 Mono,classical monocyte,CD14 Mono
+TGCGCACTCTTGAG-1,CD14 Mono,monocyte,CD14 Mono
+TGCGTAGAATAAGG-1,CD14 Mono,macrophage,CD14 Mono
+TGCGTAGACGGGAA-1,B,B cell,B
+TGCGTAGATGGTCA-1,CD16 Mono,macrophage,CD14 Mono
+TGCTAGGAAACCGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGCTAGGATAGTCG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGCTATACGGTTCA-1,CD14 Mono,dendritic cell,DC
+TGCTATACTGCTGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGCTGAGAGAGCAG-1,NK,innate lymphoid cell,NK
+TGCTGAGATTATCC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGAAAGACTCTCG-1,B,B cell,B
+TGGAAAGAGCGATT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGAAAGAGGTCAT-1,CD16 Mono,macrophage,CD14 Mono
+TGGAAAGATATGGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGGAACACAAACAG-1,NK,innate lymphoid cell,NK
+TGGAACACGCTAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGAAGCTCAGATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGACCCTACACTG-1,CD14 Mono,monocyte,CD14 Mono
+TGGACCCTCATGGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGACCCTGGTACT-1,CD16 Mono,macrophage,CD14 Mono
+TGGACTGAGTATGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGGAGACTATCAGC-1,CD14 Mono,monocyte,CD14 Mono
+TGGAGACTGAAACA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TGGAGACTTCAAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGAGACTTGACCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGAGGGACGGAGA-1,CD14 Mono,monocyte,CD14 Mono
+TGGAGGGAGCTATG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGATCGATAAAGG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGGATGTGACCTAG-1,B,B cell,B
+TGGATGTGATGTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGATGTGTGAAGA-1,B,B cell,B
+TGGATTCTCATACG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGCAATGCTTGTT-1,B,B cell,B
+TGGCAATGGAGGGT-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGCACCTTCACGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGCACCTTCAGTG-1,CD14 Mono,monocyte,CD14 Mono
+TGGGTATGAAGAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGGTATGCACAAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGGGTATGGTACGT-1,B,B cell,B
+TGGGTATGTTTGGG-1,CD14 Mono,monocyte,CD14 Mono
+TGGTAGACATGCCA-1,CD8 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGTAGACCCTCAC-1,NK,innate lymphoid cell,NK
+TGGTAGACCTGATG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGGTAGTGCACTGA-1,CD14 Mono,macrophage,CD14 Mono
+TGGTATCTAAACAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGGTATCTCTTCCG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGGTCAGACCCAAA-1,CD4 T,hematopoietic stem cell,Other
+TGGTCAGACCGTTC-1,NK,innate lymphoid cell,NK
+TGGTTACTGACGTT-1,CD14 Mono,monocyte,CD14 Mono
+TGGTTACTGTTCTT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGTAACCTAGAGGC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TGTAACCTTGCCTC-1,CD14 Mono,monocyte,CD14 Mono
+TGTAATGACACAAC-1,NK,innate lymphoid cell,NK
+TGTAATGAGGTAAA-1,NK,natural killer cell,NK
+TGTACTTGCTCTAT-1,CD16 Mono,macrophage,CD14 Mono
+TGTAGGTGCGAGAG-1,B,B cell,B
+TGTAGGTGCTATGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTAGGTGCTCTAT-1,DC,dendritic cell,DC
+TGTAGGTGTGCTGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGTAGTCTTCCAGA-1,CD4 T,hematopoietic stem cell,Other
+TGTAGTCTTGCACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGTATCTGTTAGGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTATGCTCATGGT-1,B,B cell,B
+TGTATGCTGTAGGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTATGCTTTCATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTCAGGAATACCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGTCAGGAGATGAA-1,CD16 Mono,macrophage,CD14 Mono
+TGTCTAACCCCTTG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TGTGACGATTCTCA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGTGAGACTGTCAG-1,CD16 Mono,macrophage,CD14 Mono
+TGTGAGACTTGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTGAGTGACCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TGTGAGTGAGTGCT-1,CD16 Mono,macrophage,CD14 Mono
+TGTGAGTGGAGATA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGTGATCTCTCTAT-1,B,B cell,B
+TGTGATCTGACACT-1,CD8 T,"CD8-positive, alpha-beta T cell",CD8 T
+TGTGGATGGCCAAT-1,B,B cell,B
+TGTTAAGACAAAGA-1,CD14 Mono,monocyte,CD14 Mono
+TGTTAAGATAAGGA-1,CD14 Mono,monocyte,CD14 Mono
+TGTTAAGATTGGCA-1,CD14 Mono,macrophage,CD14 Mono
+TGTTACACCGCATA-1,CD16 Mono,macrophage,CD14 Mono
+TGTTACACGACTAC-1,CD14 Mono,monocyte,CD14 Mono
+TGTTACTGGCTACA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TGTTACTGTAGTCG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTAACCACCGTAAC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTAACCACTAAGGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTAACCACTCAGAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTACACACGTGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTACACACTCCTAT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTACCATGAATCGC-1,CD14 Mono,monocyte,CD14 Mono
+TTACCATGGTTGAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTACCATGTGTCTT-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTACCATGTTGTGG-1,B,B cell,B
+TTACGACTGAGAGC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTACGACTTGACAC-1,CD14 Mono,macrophage,CD14 Mono
+TTACGTACGTTCAG-1,Platelet,platelet,Platelet
+TTACTCGAACGTTG-1,Other,B cell,B
+TTACTCGAAGAATG-1,CD14 Mono,macrophage,CD14 Mono
+TTACTCGACGCAAT-1,DC,dendritic cell,DC
+TTACTCGAGGGTGA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTACTCGATCTACT-1,NK,innate lymphoid cell,NK
+TTAGAATGTGGTGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTAGAATGTGTAGC-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TTAGACCTCCTACC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTAGACCTCCTTTA-1,CD14 Mono,monocyte,CD14 Mono
+TTAGCTACAACCGT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTAGCTACTGTCCC-1,CD16 Mono,macrophage,CD14 Mono
+TTAGCTACTTTCGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTAGGGACGCGAAG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTAGGGTGCTGGAT-1,B,B cell,B
+TTAGGGTGTCCTGC-1,CD16 Mono,macrophage,CD14 Mono
+TTAGGTCTACTTTC-1,CD14 Mono,macrophage,CD14 Mono
+TTAGTCACCAGTTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTAGTCTGAAAGCA-1,B,B cell,B
+TTAGTCTGCCAACA-1,NK,innate lymphoid cell,NK
+TTAGTCTGTGCACA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTATCCGACTAGTG-1,B,B cell,B
+TTATCCGAGAAAGT-1,CD16 Mono,monocyte,CD14 Mono
+TTATGAGAGATAAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTATGCACGTCACA-1,B,B cell,B
+TTATGGCTTATGGC-1,DC,dendritic cell,DC
+TTATTCCTATGCTG-1,CD14 Mono,monocyte,CD14 Mono
+TTATTCCTGGACAG-1,B,B cell,B
+TTATTCCTGGTACT-1,B,B cell,B
+TTATTCCTTCGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCAAAGATAAAGG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCAACACAACAGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCAACACCCCAAA-1,CD14 Mono,monocyte,CD14 Mono
+TTCAACACGGACGA-1,CD16 Mono,macrophage,CD14 Mono
+TTCAAGCTAAGAAC-1,CD14 Mono,monocyte,CD14 Mono
+TTCAAGCTAGATGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCAAGCTGTTGAC-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TTCAAGCTTCCAAG-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TTCAAGCTTGATGC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTCAAGCTTTCGCC-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTCACAACCCGTTC-1,CD14 Mono,monocyte,CD14 Mono
+TTCACAACGTCTGA-1,CD16 Mono,non-classical monocyte,CD16 Mono
+TTCAGACTACCCAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TTCAGACTCTCGAA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTCAGTACCGACTA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCAGTACTCAAGC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCAGTACTCCTAT-1,CD14 Mono,macrophage,CD14 Mono
+TTCAGTTGCCAAGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCAGTTGTCCTTA-1,DC,dendritic cell,DC
+TTCAGTTGTCTAGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCAGTTGTCTCGC-1,B,B cell,B
+TTCATCGAGGTGGA-1,CD14 Mono,monocyte,CD14 Mono
+TTCATGTGTGGTGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCATTCTATGTCG-1,CD14 Mono,monocyte,CD14 Mono
+TTCATTCTTCTCTA-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCCAAACCTATGG-1,CD14 Mono,macrophage,CD14 Mono
+TTCCAAACCTCCCA-1,B,B cell,B
+TTCCAAACTCCCAC-1,NK,innate lymphoid cell,NK
+TTCCAAACTTGACG-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCCATGACGAGAG-1,CD14 Mono,monocyte,CD14 Mono
+TTCCATGACTGTCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCCCACTTGAGGG-1,NK,innate lymphoid cell,NK
+TTCCCACTTGTCTT-1,CD14 Mono,monocyte,CD14 Mono
+TTCCTAGAAAGTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCCTAGACTAGTG-1,CD16 Mono,macrophage,CD14 Mono
+TTCGAGGACTCTAT-1,CD4 T,"activated CD4-positive, alpha-beta T cell",CD4 T
+TTCGAGGAGGGCAA-1,CD4 T,"CD4-positive, alpha-beta T cell",CD4 T
+TTCGAGGATAGAAG-1,CD16 Mono,macrophage,CD14 Mono
+TTCGATTGAGCATC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCGGAGAATGCCA-1,CD14 Mono,macrophage,CD14 Mono
+TTCGGAGATGTGCA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCGTATGAAAAGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCGTATGGATAGA-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTCGTATGGTCTGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCGTATGTCCTTA-1,CD16 Mono,monocyte,CD14 Mono
+TTCTACGAACGTAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCTACGAGTTGGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCTAGTGACACGT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCTAGTGCATGAC-1,CD14 Mono,monocyte,CD14 Mono
+TTCTAGTGGAGAGC-1,NK,innate lymphoid cell,NK
+TTCTAGTGGTCACA-1,CD16 Mono,monocyte,CD14 Mono
+TTCTCAGAAGAGAT-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCTCAGAAGCATC-1,B,B cell,B
+TTCTCAGATGGAGG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTCTGATGGAGACG-1,NK,innate lymphoid cell,NK
+TTCTTACTCTGGAT-1,CD16 Mono,macrophage,CD14 Mono
+TTGAACCTCCTTGC-1,B,B cell,B
+TTGAATGAACTACG-1,CD16 Mono,macrophage,CD14 Mono
+TTGAATGACTTACT-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTGAATGATCTCAT-1,B,B cell,B
+TTGACACTCTGTAG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGACACTGATAAG-1,B,B cell,B
+TTGAGGACAGAACA-1,CD14 Mono,classical monocyte,CD14 Mono
+TTGAGGACTACGCA-1,DC,dendritic cell,DC
+TTGAGGTGGACGGA-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTGCATTGAGCTAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGCATTGCTAAGC-1,CD14 Mono,monocyte,CD14 Mono
+TTGCATTGTGACTG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTGCTAACACCAAC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGCTAACACGCTA-1,CD16 Mono,macrophage,CD14 Mono
+TTGCTAACCACTCC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGCTATGGTACGT-1,CD14 Mono,macrophage,CD14 Mono
+TTGCTATGGTAGGG-1,CD16 Mono,macrophage,CD14 Mono
+TTGGAGACCAATCG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTGGAGACGCTATG-1,CD14 Mono,macrophage,CD14 Mono
+TTGGAGACTATGGC-1,B,B cell,B
+TTGGGAACTGAACC-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGGTACTACTGGT-1,CD14 Mono,monocyte,CD14 Mono
+TTGGTACTCTTAGG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTGGTACTGAATCC-1,B,B cell,B
+TTGGTACTGGATTC-1,B,B cell,B
+TTGTACACGTTGTG-1,B,B cell,B
+TTGTACACTTGCAG-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T
+TTGTAGCTAGCTCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTGTAGCTCTCTTA-1,B,B cell,B
+TTGTCATGGACGGA-1,NK,innate lymphoid cell,NK
+TTTAGAGATCCTCG-1,B,B cell,B
+TTTAGCTGATACCG-1,CD4 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTTAGCTGGATACC-1,CD14 Mono,monocyte,CD14 Mono
+TTTAGCTGTACTCT-1,DC,monocyte,CD14 Mono
+TTTAGGCTCCTTTA-1,CD14 Mono,macrophage,CD14 Mono
+TTTATCCTGTTGTG-1,CD16 Mono,macrophage,CD14 Mono
+TTTCACGAGGTTCA-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTTCAGTGGAAGGC-1,CD8 T,"CD8-positive, alpha-beta cytotoxic T cell",CD8 T
+TTTCAGTGTCACGA-1,B,B cell,B
+TTTCAGTGTCTATC-1,CD14 Mono,monocyte,CD14 Mono
+TTTCAGTGTGCAGT-1,B,B cell,B
+TTTCCAGAGGTGAG-1,CD4 T,"CD4-positive, alpha-beta memory T cell",CD4 T
+TTTCGAACACCTGA-1,DC,follicular B cell,B
+TTTCGAACTCTCAT-1,CD14 Mono,monocyte,CD14 Mono
+TTTCTACTGAGGCA-1,B,plasma cell,B
+TTTCTACTTCCTCG-1,B,B cell,B
+TTTGCATGAGAGGC-1,B,B cell,B
+TTTGCATGCCTCAC-1,CD4 T,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",CD4 T

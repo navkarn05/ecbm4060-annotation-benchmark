@@ -1,0 +1,9 @@
+,"LogReg, no integration",Harmony + LogReg,scANVI + scArches
+CD4 T,0.83,0.89,0.87
+CD8 T,0.74,0.79,0.79
+NK,0.95,0.95,0.91
+B,1.0,1.0,1.0
+CD14 Mono,0.98,0.98,0.99
+CD16 Mono,0.92,0.95,0.95
+DC,0.89,0.93,0.93
+Platelet,0.0,0.0,0.0

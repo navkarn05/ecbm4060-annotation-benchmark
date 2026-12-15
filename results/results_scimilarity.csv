@@ -1,0 +1,4 @@
+method,train,test,acc,macroF1
+SCimilarity (pretrained),SCimilarity atlas,v1,0.8297397769516729,0.7737118679219781
+SCimilarity (pretrained),SCimilarity atlas,v3,0.8868873905605313,0.8973465303200441
+SCimilarity (pretrained),SCimilarity atlas,scp345,0.7259995305531649,0.6866531355085094
